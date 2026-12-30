@@ -10,14 +10,14 @@
   "theme_color": "#0b0c0e",
   "icons": [
     {
-      "src": "/profile-search-icon.png",
+      "src": "/profile-search-icon.png?v=20261230-photo1",
       "sizes": "96x96",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/profile.jpg?v=20260923-searchicon1",
-      "sizes": "320x320",
+      "src": "/assets/profile.jpg?v=20261230-photo1",
+      "sizes": "640x640",
       "type": "image/jpeg",
       "purpose": "any"
     }
