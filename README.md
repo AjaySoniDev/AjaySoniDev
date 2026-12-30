@@ -2,86 +2,85 @@
 
 # Ajay Soni
 
-### Applied AI · Data Science · Computer Vision · Practical ML Systems 
+### Applied AI/ML · Computer Vision · AI Security · Practical ML Systems
 
 <p>
-  BCA Data Science student building practical machine learning, computer vision, and data-driven systems.
+  BCA Data Science student &amp; <strong>SAS Certified Associate</strong> building practical machine learning, computer vision, and security-focused AI systems.
   <br />
-  Focused on turning experiments, notebooks, and models into usable tools, structured workflows, and real-world applications.
+  Turning experiments, notebooks, and research prototypes into structured, explainable, and deployable software.
 </p>
 
-<br />
-
 <p>
-  <a href="https://github.com/AjaySoniDev?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-AI%20%7C%20ML%20%7C%20Data%20Science-2563EB?style=for-the-badge" alt="Projects" />
+  <a href="https://www.ajaysonidev.site/">
+    <img src="https://img.shields.io/badge/Portfolio-ajaysonidev.site-0B0C0E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Applied%20Machine%20Learning-16A34A?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Direction-Computer%20Vision%20%26%20Edge%20AI-F97316?style=for-the-badge" alt="Direction" />
-</p>
-
-<br />
-
-<p>
+  <a href="https://www.ajaysonidev.site/projects">
+    <img src="https://img.shields.io/badge/Projects-Showcase-2563EB?style=for-the-badge" alt="Projects Showcase" />
+  </a>
   <a href="https://www.linkedin.com/in/ajaysonidev/">
     <img src="https://img.shields.io/badge/LinkedIn-Ajay%20Soni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:programmingwithcode@gmail.com">
-    <img src="https://img.shields.io/badge/Email-programmingwithcode%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:officialprofessionalmail@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/AjaySoniDev">
-    <img src="https://img.shields.io/badge/GitHub-AjaySoni--Dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://www.instagram.com/ajaysonidev/">
+    <img src="https://img.shields.io/badge/Instagram-%40ajaysonidev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=AjaySoniDev&style=for-the-badge&color=2563EB" alt="Profile views" />
+  <img src="https://img.shields.io/badge/SAS-Certified%20Associate-16A34A?style=flat-square" alt="SAS Certified Associate" />
+  <img src="https://img.shields.io/badge/Focus-Applied%20AI%20%26%20CV-2563EB?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Direction-AI%20Security%20%26%20Edge%20AI-F97316?style=flat-square" alt="Direction" />
+  <img src="https://komarev.com/ghpvc/?username=AjaySoniDev&style=flat-square&color=2563EB" alt="Profile views" />
 </p>
 
 </div>
 
 ---
 
-## Profile
+## About
 
-I work on applied AI and data science projects where the goal is not only model training, but also building systems that are understandable, usable, and documented.
+I build applied AI, computer vision, and security-oriented software where the goal is not just training a model, but shipping **understandable, evidence-aware, well-documented systems** with honest boundaries.
 
-My current focus areas are machine learning workflows, computer vision pipelines, notebook-based experimentation, data science tools, and edge-focused AI ideas.
+- **Canonical website:** [ajaysonidev.site](https://www.ajaysonidev.site/) · [Projects](https://www.ajaysonidev.site/projects) · [Resume (PDF)](https://www.ajaysonidev.site/Resume.pdf)
+- **Certification:** *SAS Certified Associate: Modeling Using SAS Visual Statistics*
+- **Contact:** [`officialprofessionalmail@gmail.com`](mailto:officialprofessionalmail@gmail.com)
 
 ---
 
-## Featured Public Repositories
+## 👑 Flagship Projects
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">VXN-RAMNet</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">👑 VeriTrustLab-Security</h3>
       <p align="center">
-        GPS-free visual route memory research system using video frames, EfficientNetB0 embeddings, similarity matching, and backtracking branch-graph logic.
+        Evidence-aware email threat investigation platform with MailGraph parsing, Trust-Boundary GeoTrace, Campaign Memory, Ed25519 Evidence Passports, persistent SMTP gateway, Vercel APIs, and Supabase persistence.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Flagship-Security-F59E0B?style=flat-square" alt="Flagship Security" />
+        <img src="https://img.shields.io/badge/Visibility-Private-475569?style=flat-square" alt="Private Repository" />
+      </p>
+      <p align="center">
+        <a href="https://veritrustlab.in/">
+          <img src="https://img.shields.io/badge/Visit-veritrustlab.in-2563EB?style=for-the-badge" alt="VeriTrustLab Website" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">👑 VXN-RAMNet</h3>
+      <p align="center">
+        Offline camera-based visual route-memory research core using deterministic sampling, EfficientNetB0 descriptors, abstention logic, checksummed artifacts, 11-method evaluation, and an 80% branch-coverage gate.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Flagship-Research-F59E0B?style=flat-square" alt="Flagship Research" />
+        <img src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?style=flat-square" alt="Python" />
       </p>
       <p align="center">
         <a href="https://github.com/AjaySoniDev/VXN-RAMNet">
           <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="VXN-RAMNet Repository" />
         </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Type-Research%20Prototype-2563EB?style=flat-square" alt="Research Prototype" />
-        <img src="https://img.shields.io/badge/Focus-Computer%20Vision-16A34A?style=flat-square" alt="Computer Vision" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">AI-DS-100</h3>
-      <p align="center">
-        Structured AI and Data Science project lab with implemented notebook bundles across basic, intermediate, and advanced learning levels.
-      </p>
-      <p align="center">
-        <a href="https://github.com/AjaySoniDev/AI-DS-100">
-          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="AI-DS-100 Repository" />
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Type-Project%20Lab-2563EB?style=flat-square" alt="Project Lab" />
-        <img src="https://img.shields.io/badge/Focus-Data%20Science-16A34A?style=flat-square" alt="Data Science" />
       </p>
     </td>
   </tr>
@@ -89,24 +88,46 @@ My current focus areas are machine learning workflows, computer vision pipelines
 
 ---
 
+## Featured Public Repositories (Priority Order)
+
+| # | Repository | Category | Summary |
+|---:|---|---|---|
+| 1 | [`VXN-RAMNet`](https://github.com/AjaySoniDev/VXN-RAMNet) | 👑 Flagship · Research | Offline camera-based visual route-memory research core using deterministic sampling, EfficientNetB0 descriptors, abstention logic, checksummed artifacts, 11-method evaluation, and 80% test coverage. |
+| 2 | [`VisionX`](https://github.com/AjaySoniDev/VisionX) | Evidence Site | SIH 2026 judge-facing static evidence site for the VisionX assistive wearable concept featuring VXN-RAMNet research sources, claim traceability, reproducible benchmarks, Playwright checks, and `/demo`. |
+| 3 | [`AI-DS-100`](https://github.com/AjaySoniDev/AI-DS-100) | Project Lab | Structured AI and Data Science project lab featuring 78 independent ZIP bundles across Basic (29), Intermediate (27), and Advanced (22) tracks covering ML, forecasting, NLP, CV, fraud, and SHAP. |
+| 4 | [`PerceptronX-Lib`](https://github.com/AjaySoniDev/PerceptronX-Lib) | Learning Library | Educational Python perceptron library exposing gradient descent, scaling checks, sigmoid and softmax activations, validation splitting, linear/binary/multiclass paths, prediction, and metric scoring. |
+| 5 | [`AutoML-Tool`](https://github.com/AjaySoniDev/AutoML-Tool) | ML Tool | Guided Python Shiny prototype for tabular ML workflows with CSV upload, missing-value imputation, encoding, degree-2 polynomial features, baseline model comparison, selection, and prediction inputs. |
+| 6 | [`AutoEDA-Tool`](https://github.com/AjaySoniDev/AutoEDA-Tool) | EDA Tool | Interactive single-file R Shiny app for exploratory data analysis with CSV upload, summary stats, histograms, scatter plots, IQR outlier detection, data types, density plots, and Pearson correlation. |
+| 7 | [`Weather-Sense-ML`](https://github.com/AjaySoniDev/Weather-Sense-ML) | Desktop ML | Cross-language C Win32 GUI and Python scikit-learn weather condition classifier using a Random Forest model, label encoder, `popen` subprocess inference, and in-memory history of up to 100 predictions. |
+| 8 | [`Num-Guess-C`](https://github.com/AjaySoniDev/Num-Guess-C) | First Project | Native Unicode Win32 number-guessing game written in C featuring event-driven controls, input validation, 5-attempt limit, attempt-based scoring, contextual hints, and persistent session score state. |
+
+> Looking for the full documentation of my personal portfolio website hosted in this repo? See [`README.portfolio.md`](README.portfolio.md).
+
+---
+
 ## Core Areas
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <b>Machine Learning</b>
+    <td align="center" width="25%">
+      <b>Applied AI &amp; ML</b>
       <br />
-      Model training, evaluation, classification, regression, and workflow automation.
+      Training, evaluation, baselines, explainability, and structured ML workflows.
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <b>Computer Vision</b>
       <br />
-      Visual route memory, CNN pipelines, image classification, and edge-focused vision systems.
+      Visual route memory, EfficientNet embeddings, OpenCV pipelines, and edge-focused vision.
     </td>
-    <td align="center" width="33%">
-      <b>Data Science Tools</b>
+    <td align="center" width="25%">
+      <b>AI Security &amp; Forensics</b>
       <br />
-      EDA tools, AutoML workflows, notebooks, dashboards, and structured project labs.
+      Email threat analysis, cryptographic evidence provenance, and trust-boundary design.
+    </td>
+    <td align="center" width="25%">
+      <b>Full-Stack Data Tools</b>
+      <br />
+      Shiny apps, Pyodide notebooks, Supabase + Vercel web platforms, and automation.
     </td>
   </tr>
 </table>
@@ -127,46 +148,31 @@ My current focus areas are machine learning workflows, computer vision pipelines
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
-### AI, Data Science and Notebooks
+### AI, Data Science &amp; Testing
 
 <p>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
 </p>
 
-### Web, Tools and Deployment
+### Web, Cloud &amp; Deployment
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/Shiny-0099F9?style=for-the-badge&logo=rstudio&logoColor=white" alt="Shiny" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
-</div>
-
----
-
-## Current Learning Direction
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">Mathematics for AI/ML</td>
-    <td align="center">Python and model implementation</td>
-    <td align="center">Computer vision systems</td>
-    <td align="center">Real-world deployment workflows</td>
-  </tr>
-</table>
 
 </div>
 
@@ -175,36 +181,16 @@ My current focus areas are machine learning workflows, computer vision pipelines
 ## GitHub Stats
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://git.io/awesome-stats-card">
-        <img
-          src="https://awesome-github-stats.azurewebsites.net/user-stats/AjaySoniDev?cardType=level&theme=dark&fontFamily=&preferLogin=false&Border=18040400"
-          alt="Ajay Soni GitHub Stats"
-        />
-      </a>
-    </td>
-    <!-- <td align="center">
-      <a href="https://git.io/awesome-stats-card">
-        <img
-          src="https://github-readme-streak-stats.herokuapp.com?user=AjaySoniDev&theme=dark&hide_border=true"
-          alt="Ajay Soni GitHub Stats"
-        />
-      </a>
-    </td> -->
-  </tr>
-
-  
-</table>
-
+  <a href="https://git.io/awesome-stats-card">
+    <img
+      src="https://awesome-github-stats.azurewebsites.net/user-stats/AjaySoniDev?cardType=level&theme=dark&fontFamily=&preferLogin=false&Border=18040400"
+      alt="Ajay Soni GitHub Stats"
+    />
+  </a>
 </div>
 
 ---
 
 <div align="center">
-
-<b>Learning by building. Improving by shipping. Documenting the process.</b>
-
+  <b>Learning by building. Improving by shipping. Documenting the process.</b>
 </div>
