@@ -2,124 +2,38 @@
   'use strict';
 
   const root = document.documentElement;
-  const copyButton = document.getElementById('copyEmail');
-  const toast = document.getElementById('toast');
   const themeMeta = document.querySelector('meta[name="theme-color"]');
-  const footerLinkedIn = document.querySelector('.social-button[aria-label="LinkedIn"]');
-  const footerLinkedInIcon = footerLinkedIn?.querySelector('svg');
-  let toastTimer;
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-  // The portfolio is intentionally light-only. Remove any preference stored by
-  // earlier versions and force the light token set before the first paint cycle.
-  root.dataset.theme = 'light';
-  localStorage.removeItem('ajay-links-theme');
-  themeMeta?.setAttribute('content', '#eaf8f1');
-
-  const ensureMeta = (name, content) => {
-    let meta = document.querySelector(`meta[name="${name}"]`);
-    if (!meta) {
-      meta = document.createElement('meta');
-      meta.setAttribute('name', name);
-      document.head.appendChild(meta);
-    }
-    meta.setAttribute('content', content);
-  };
-
-  const ensurePropertyMeta = (property, content) => {
-    let meta = document.querySelector(`meta[property="${property}"]`);
-    if (!meta) {
-      meta = document.createElement('meta');
-      meta.setAttribute('property', property);
-      document.head.appendChild(meta);
-    }
-    meta.setAttribute('content', content);
-  };
-
-  const ensureLink = (rel, href, extra = {}) => {
-    let link = document.querySelector(`link[rel="${rel}"]`);
-    if (!link) {
-      link = document.createElement('link');
-      link.setAttribute('rel', rel);
-      document.head.appendChild(link);
-    }
-    link.setAttribute('href', href);
-    Object.entries(extra).forEach(([key, value]) => link.setAttribute(key, value));
-    return link;
-  };
-
-  const loadStylesheet = (id, href) => {
-    if (document.getElementById(id)) return;
-    const link = document.createElement('link');
-    link.id = id;
-    link.rel = 'stylesheet';
-    link.href = href;
-    document.head.appendChild(link);
-  };
-
-  loadStylesheet('portfolio-enhancements', '/portfolio-enhancements.css?v=20260918-8');
-  loadStylesheet('desktop-responsive', '/desktop-responsive.css?v=20260918-2');
-
-  const canonicalUrl = 'https://www.ajaysonidev.site/';
-  const profileImage = `${canonicalUrl}assets/profile.jpg`;
-  const title = 'Ajay Soni | Applied AI/ML & Computer Vision Systems Builder';
-  const description = 'Ajay Soni is an Applied AI/ML & Computer Vision Systems Builder focused on practical ML systems, computer vision, AI systems, and product engineering. SAS Certified Associate.';
-
-  document.title = title;
-  ensureMeta('description', `${description} Explore projects, GitHub, LinkedIn, DevArise, resume, and professional contact links.`);
-  ensureMeta('author', 'Ajay Soni');
-  ensureMeta('robots', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
-  ensureMeta('googlebot', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
-  ensureMeta('bingbot', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
-  ensureMeta('keywords', 'Ajay Soni, AI System Builder, Applied AI, Machine Learning, Computer Vision, AI ML, SAS Certified Associate, Python, AI Systems, DevArise, AjaySoniDev, ajaysonidev');
-  ensureMeta('application-name', 'Ajay Soni');
-  ensureMeta('creator', 'Ajay Soni');
-
-  ensureLink('canonical', canonicalUrl);
-  const icon = ensureLink('icon', '/profile-search-icon.png', { type: 'image/png', sizes: '96x96' });
-  icon.setAttribute('fetchpriority', 'high');
-  ensureLink('apple-touch-icon', '/assets/profile.jpg?v=20260923-searchicon1', { sizes: '320x320' });
-  ensureLink('manifest', '/site.webmanifest?v=20260923-searchicon1');
-
-  ensurePropertyMeta('og:type', 'profile');
-  ensurePropertyMeta('og:site_name', 'Ajay Soni');
-  ensurePropertyMeta('og:locale', 'en_IN');
-  ensurePropertyMeta('og:title', title);
-  ensurePropertyMeta('og:description', 'Applied AI/ML and computer vision systems builder. Explore Ajay Soni’s projects, professional profiles, resume, and contact links.');
-  ensurePropertyMeta('og:url', canonicalUrl);
-  ensurePropertyMeta('og:image', profileImage);
-  ensurePropertyMeta('og:image:secure_url', profileImage);
-  ensurePropertyMeta('og:image:type', 'image/jpeg');
-  ensurePropertyMeta('og:image:width', '320');
-  ensurePropertyMeta('og:image:height', '320');
-  ensurePropertyMeta('og:image:alt', 'Ajay Soni — Applied AI/ML & Computer Vision Systems Builder');
-  ensurePropertyMeta('profile:first_name', 'Ajay');
-  ensurePropertyMeta('profile:last_name', 'Soni');
-
-  ensureMeta('twitter:card', 'summary_large_image');
-  ensureMeta('twitter:title', title);
-  ensureMeta('twitter:description', 'Applied AI/ML and computer vision systems builder. Explore projects, resume, and professional links.');
-  ensureMeta('twitter:image', profileImage);
-  ensureMeta('twitter:image:alt', 'Ajay Soni — Applied AI/ML & Computer Vision Systems Builder');
-
-  if (footerLinkedIn) {
-    footerLinkedIn.style.color = 'var(--muted)';
+  // Enforce obsidian dark theme and clear any legacy theme preference.
+  root.dataset.theme = 'dark';
+  try {
+    localStorage.removeItem('ajay-links-theme');
+  } catch {
+    // Ignore storage access errors in restricted browsing modes.
   }
-  if (footerLinkedInIcon) {
-    footerLinkedInIcon.style.width = '20px';
-    footerLinkedInIcon.style.height = '20px';
-    footerLinkedInIcon.style.display = 'block';
-    footerLinkedInIcon.style.overflow = 'visible';
-    footerLinkedInIcon.style.fill = 'currentColor';
-    footerLinkedInIcon.style.stroke = 'none';
-  }
+  themeMeta?.setAttribute('content', '#0b0c0e');
+
+  /* ------------------------------------------------------------------------
+     Toast Notification Helper
+     ------------------------------------------------------------------------ */
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
 
   const showToast = (message) => {
     if (!toast) return;
     toast.textContent = message;
     toast.classList.add('is-visible');
     clearTimeout(toastTimer);
-    toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 1800);
+    toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 2000);
   };
+
+  /* ------------------------------------------------------------------------
+     Copy Email Button
+     ------------------------------------------------------------------------ */
+  const copyButton = document.getElementById('copyEmail');
+  let copyResetTimer = null;
 
   const copyText = async (text) => {
     if (navigator.clipboard && window.isSecureContext) {
@@ -140,17 +54,25 @@
 
   copyButton?.addEventListener('click', async () => {
     const email = copyButton.dataset.email;
+    if (!email) return;
     try {
       await copyText(email);
       copyButton.classList.add('is-copied');
-      showToast('Email copied');
-      window.setTimeout(() => copyButton.classList.remove('is-copied'), 1600);
+      copyButton.setAttribute('aria-label', 'Email address copied');
+      showToast('Email copied to clipboard');
+      clearTimeout(copyResetTimer);
+      copyResetTimer = window.setTimeout(() => {
+        copyButton.classList.remove('is-copied');
+        copyButton.setAttribute('aria-label', 'Copy email address');
+      }, 1700);
     } catch {
       showToast('Copy failed — tap the email instead');
     }
   });
 
-
+  /* ------------------------------------------------------------------------
+     Featured Image Viewer (Lightbox)
+     ------------------------------------------------------------------------ */
   const imageViewerTrigger = document.getElementById('imageViewerTrigger');
   const imageViewer = document.getElementById('imageViewer');
   const imageViewerImage = document.getElementById('imageViewerImage');
@@ -203,7 +125,7 @@
         ? imageViewerReturnFocus
         : imageViewerTrigger;
       focusTarget?.focus({ preventScroll: true });
-    }, 190);
+    }, 240);
   };
 
   imageViewerTrigger?.addEventListener('click', openImageViewer);
@@ -215,5 +137,169 @@
     }
   });
 
-  requestAnimationFrame(() => document.body.classList.add('is-ready'));
+  /* ------------------------------------------------------------------------
+     Scroll Progress Hairline (Projects Page)
+     ------------------------------------------------------------------------ */
+  const scrollProgressBar = document.getElementById('scrollProgressBar');
+  if (scrollProgressBar) {
+    let scrollRaf = 0;
+    const updateScrollProgress = () => {
+      scrollRaf = 0;
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+      scrollProgressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    };
+    const onScroll = () => {
+      if (!scrollRaf) {
+        scrollRaf = requestAnimationFrame(updateScrollProgress);
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    updateScrollProgress();
+  }
+
+  /* ------------------------------------------------------------------------
+     Staggered Scroll Reveal for Project Cards
+     ------------------------------------------------------------------------ */
+  const projectCards = Array.from(document.querySelectorAll('.project-card.reveal'));
+  if (projectCards.length > 0) {
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      projectCards.forEach((card) => card.classList.add('is-in-view'));
+    } else {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in-view');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+      );
+      projectCards.forEach((card) => observer.observe(card));
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     Ambient Cursor Glow & Interactive Card Spotlight + Subtle 3D Tilt
+     ------------------------------------------------------------------------ */
+  if (isFinePointer && !prefersReducedMotion) {
+    let bodyRaf = 0;
+    let pointerX = 0;
+    let pointerY = 0;
+
+    document.addEventListener(
+      'pointermove',
+      (event) => {
+        if (event.pointerType !== 'mouse') return;
+        pointerX = event.clientX;
+        pointerY = event.clientY;
+        if (!bodyRaf) {
+          bodyRaf = requestAnimationFrame(() => {
+            bodyRaf = 0;
+            root.style.setProperty('--pointer-x', `${pointerX}px`);
+            root.style.setProperty('--pointer-y', `${pointerY}px`);
+            root.style.setProperty('--pointer-opacity', '1');
+          });
+        }
+      },
+      { passive: true }
+    );
+
+    document.addEventListener('pointerleave', () => {
+      root.style.setProperty('--pointer-opacity', '0');
+    });
+
+    const interactiveCards = document.querySelectorAll('.link-card, .project-card');
+    interactiveCards.forEach((card) => {
+      const isProjectCard = card.classList.contains('project-card');
+      const maxTilt = isProjectCard ? 2.6 : 1.6;
+      const liftY = isProjectCard ? -4 : -2.5;
+      let cardRaf = 0;
+      let localX = 0;
+      let localY = 0;
+      let rect = null;
+
+      card.addEventListener('pointerenter', () => {
+        rect = card.getBoundingClientRect();
+        card.classList.add('is-tilting');
+      });
+
+      card.addEventListener('pointermove', (event) => {
+        if (event.pointerType !== 'mouse') return;
+        if (!rect) rect = card.getBoundingClientRect();
+        localX = event.clientX - rect.left;
+        localY = event.clientY - rect.top;
+
+        if (!cardRaf) {
+          cardRaf = requestAnimationFrame(() => {
+            cardRaf = 0;
+            if (!rect || rect.width === 0 || rect.height === 0) return;
+            const normX = localX / rect.width;
+            const normY = localY / rect.height;
+            const rotateY = (normX - 0.5) * maxTilt * 2;
+            const rotateX = (0.5 - normY) * maxTilt * 2;
+
+            card.style.setProperty('--card-x', `${localX.toFixed(1)}px`);
+            card.style.setProperty('--card-y', `${localY.toFixed(1)}px`);
+            card.style.transform = `perspective(900px) translateY(${liftY}px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+          });
+        }
+      });
+
+      card.addEventListener('pointerleave', () => {
+        if (cardRaf) {
+          cancelAnimationFrame(cardRaf);
+          cardRaf = 0;
+        }
+        rect = null;
+        card.classList.remove('is-tilting');
+        card.style.transform = '';
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     Trigger Initial Entrance Animations & Release Transform Fill After Settle
+     ------------------------------------------------------------------------ */
+  const revealElements = Array.from(document.querySelectorAll('.reveal'));
+
+  revealElements.forEach((el) => {
+    const settle = () => {
+      el.classList.remove('reveal', 'is-in-view');
+      el.classList.add('is-revealed');
+    };
+    el.addEventListener(
+      'animationend',
+      (event) => {
+        if (event.target === el && (event.animationName === 'reveal-up' || event.animationName === 'reveal-avatar')) {
+          settle();
+        }
+      },
+      { once: true }
+    );
+  });
+
+  if (prefersReducedMotion) {
+    revealElements.forEach((el) => {
+      el.classList.remove('reveal', 'is-in-view');
+      el.classList.add('is-revealed');
+    });
+  } else {
+    requestAnimationFrame(() => {
+      document.body.classList.add('is-ready');
+    });
+    // Safety fallback for home-page elements in case animationend is skipped (e.g. background tab).
+    window.setTimeout(() => {
+      revealElements.forEach((el) => {
+        if (el.classList.contains('project-card') && !el.classList.contains('is-in-view')) return;
+        if (el.classList.contains('reveal')) {
+          el.classList.remove('reveal', 'is-in-view');
+          el.classList.add('is-revealed');
+        }
+      });
+    }, 1800);
+  }
 })();

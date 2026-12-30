@@ -1,17 +1,18 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#eaf8f1" />
-  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta name="color-scheme" content="dark" />
   <title>Projects | Ajay Soni</title>
   <meta name="description" content="Selected public projects by Ajay Soni across applied AI/ML, computer vision, AI security, and practical ML systems." />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
   <link rel="canonical" href="https://www.ajaysonidev.site/projects" />
   <link rel="icon" href="/profile-search-icon.png" type="image/png" sizes="96x96" />
   <link rel="apple-touch-icon" href="/assets/profile.jpg?v=20260923-searchicon1" sizes="320x320" />
-  <link rel="manifest" href="/site.webmanifest?v=20260923-searchicon1" />
+  <link rel="manifest" href="/site.webmanifest?v=20261230-dark1" />
+
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Ajay Soni" />
   <meta property="og:title" content="Projects | Ajay Soni" />
@@ -24,229 +25,145 @@
   <meta property="og:image:alt" content="Ajay Soni — Applied AI/ML &amp; Computer Vision Systems Builder" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:image" content="https://www.ajaysonidev.site/assets/profile.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    * { box-sizing: border-box; }
-    html { color-scheme: light; }
-    body {
-      margin: 0;
-      min-height: 100dvh;
-      color: #163127;
-      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background:
-        radial-gradient(90% 55% at -8% 4%, rgba(86,215,173,.22), transparent 58%),
-        radial-gradient(76% 52% at 108% 10%, rgba(111,190,210,.18), transparent 60%),
-        radial-gradient(74% 54% at 12% 92%, rgba(74,205,158,.16), transparent 64%),
-        linear-gradient(150deg, #f8fcfa 0%, #edf9f4 48%, #dff3e9 100%);
-    }
-    a { color: inherit; }
-    .shell {
-      width: min(calc(100% - 30px), 980px);
-      margin: 0 auto;
-      padding: max(28px, env(safe-area-inset-top)) 0 max(34px, env(safe-area-inset-bottom));
-    }
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-    .back {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      min-height: 34px;
-      padding: 0 11px;
-      border: 1px solid rgba(45,108,84,.16);
-      border-radius: 12px;
-      text-decoration: none;
-      color: #536f64;
-      background: rgba(255,255,255,.82);
-      box-shadow: 0 6px 18px rgba(35,88,70,.07);
-      font-size: .84rem;
-      font-weight: 500;
-      transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
-    }
-    .back:hover { transform: translateY(-1px); background: rgba(255,255,255,.94); box-shadow: 0 8px 22px rgba(35,88,70,.09); }
-    .back svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; }
-    .brand { display: inline-flex; align-items: center; gap: 9px; color: #6a8178; font-size: .84rem; font-weight: 500; }
-    .brand img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
-    .intro { max-width: 700px; margin-bottom: 26px; }
-    h1 { margin: 0; font-size: clamp(1.9rem, 4.3vw, 2.85rem); line-height: 1.06; letter-spacing: -.04em; }
-    .intro p { margin: 10px 0 0; max-width: 640px; color: #70877e; font-size: clamp(.90rem, 1.7vw, 1rem); line-height: 1.6; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
-    .project {
-      display: flex;
-      flex-direction: column;
-      min-height: 202px;
-      padding: 20px;
-      border: 1px solid rgba(50,119,94,.20);
-      border-radius: 14px;
-      text-decoration: none;
-      background: linear-gradient(135deg, rgba(255,255,255,.96), rgba(239,249,245,.90));
-      box-shadow: 0 14px 34px rgba(34,87,69,.10), 0 1px 0 rgba(255,255,255,.92) inset;
-      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-    }
-    .project:hover { transform: translateY(-3px); border-color: rgba(43,145,108,.34); box-shadow: 0 19px 42px rgba(34,87,69,.14), 0 1px 0 rgba(255,255,255,.95) inset; }
-    .project-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      min-height: 27px;
-      padding: 0 10px;
-      border-radius: 999px;
-      color: #2e8062;
-      background: rgba(211,241,229,.86);
-      font-size: .71rem;
-      font-weight: 600;
-      letter-spacing: .01em;
-    }
-    .arrow { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: #6d877d; background: rgba(255,255,255,.76); }
-    .arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
-    .project h2 { margin: 25px 0 7px; font-size: 1.08rem; line-height: 1.28; }
-    .project p { margin: 0; color: #7c9189; font-size: .82rem; line-height: 1.55; }
-    .repo { margin-top: auto; padding-top: 18px; color: #408e71; font-size: .74rem; font-weight: 500; }
 
-    .projects-footer {
-      display: flex;
-      justify-content: center;
-      margin-top: 28px;
-      padding: 2px 0 4px;
-    }
+  <link rel="stylesheet" href="/styles.css?v=20261230-dark1" />
+  <link rel="stylesheet" href="/portfolio-enhancements.css?v=20261230-dark1" />
+  <link rel="stylesheet" href="/desktop-responsive.css?v=20261230-dark1" />
+  <noscript><style>.reveal,.project-card.reveal{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
 
-    .projects-socials {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-    }
-
-    .social-button {
-      display: grid;
-      place-items: center;
-      width: 42px;
-      height: 42px;
-      border: 1px solid rgba(67,124,102,.12);
-      border-radius: 50%;
-      color: #80928b;
-      background: rgba(255,255,255,.82);
-      box-shadow: 0 6px 18px rgba(40,91,74,.075);
-      text-decoration: none;
-      -webkit-backdrop-filter: blur(14px) saturate(118%);
-      backdrop-filter: blur(14px) saturate(118%);
-      transition: transform .18s ease, color .18s ease, background .18s ease, box-shadow .18s ease;
-    }
-
-    .social-button:hover {
-      transform: translateY(-2px);
-      color: #2f9270;
-      background: rgba(255,255,255,.96);
-      box-shadow: 0 10px 24px rgba(40,91,74,.11);
-    }
-
-    .social-button:active { transform: translateY(-1px) scale(.96); }
-
-    .social-button svg {
-      width: 20px;
-      height: 20px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 1.85;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .social-button .brand-fill { fill: currentColor; stroke: none; }
-    @media (max-width: 700px) {
-      .shell { width: min(calc(100% - 26px), 620px); padding-top: max(22px, env(safe-area-inset-top)); }
-      .topbar { margin-bottom: 22px; }
-      .brand span { display: none; }
-      .grid { grid-template-columns: 1fr; gap: 10px; }
-      .project { min-height: 168px; padding: 17px; border-radius: 12px; }
-      .project h2 { margin-top: 20px; font-size: 1rem; }
-      .project p { font-size: .80rem; }
-      .repo { padding-top: 15px; font-size: .72rem; }
-      .back { min-height: 32px; padding-inline: 10px; border-radius: 11px; font-size: .81rem; }
-      .back svg { width: 14px; height: 14px; }
-      .projects-footer { margin-top: 24px; }
-    }
-    @media (max-width: 380px) {
-      .shell { width: calc(100% - 20px); }
-      .back { padding-inline: 9px; font-size: .79rem; }
-      .project { padding: 15px; }
-      .social-button { width: 40px; height: 40px; }
-    }
-    @media (prefers-reduced-motion: reduce) { .project { transition: none; } }
-  </style>
+  <script src="/app.js?v=20261230-dark1" defer></script>
 </head>
 <body>
-  <main class="shell">
-    <div class="topbar">
-      <a class="back" href="/" aria-label="Back to Ajay Soni profile">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+  <a class="skip-link" href="#projects-grid">Skip to projects</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+  </div>
+
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+  <div class="ambient ambient--three" aria-hidden="true"></div>
+
+  <main class="projects-shell">
+    <header class="topbar reveal" style="--delay: 40ms">
+      <a class="back-button" href="/" aria-label="Back to Ajay Soni profile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
         <span>Back</span>
       </a>
-      <span class="brand"><img src="/assets/profile.jpg" alt="" /><span>Ajay Soni</span></span>
-    </div>
+      <a class="brand-chip" href="/" aria-label="Ajay Soni home">
+        <img src="/assets/profile.jpg" alt="" width="28" height="28" decoding="async" />
+        <span>Ajay Soni</span>
+      </a>
+    </header>
 
-    <section class="intro">
-      <h1>Projects</h1>
+    <section class="projects-intro reveal" style="--delay: 110ms" aria-labelledby="projects-heading">
+      <h1 id="projects-heading">Projects</h1>
       <p>Selected public work across applied AI/ML, computer vision, AI security, and practical machine-learning systems.</p>
     </section>
 
-    <section class="grid" aria-label="Selected projects">
-      <a class="project" href="https://github.com/AjaySoniDev/VXN-RAMNet" target="_blank" rel="noopener noreferrer">
-        <div class="project-top"><span class="badge">Research prototype</span><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span></div>
+    <section class="projects-grid" id="projects-grid" aria-label="Selected projects">
+      <a class="project-card reveal" style="--delay: 140ms" href="https://github.com/AjaySoniDev/VXN-RAMNet" target="_blank" rel="noopener noreferrer">
+        <div class="project-card__top">
+          <span class="project-badge">Research prototype</span>
+          <span class="project-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+          </span>
+        </div>
         <h2>VXN-RAMNet</h2>
         <p>GPS-free visual route-memory research prototype for constrained camera-only route learning and recognition.</p>
-        <span class="repo">GitHub · AjaySoniDev/VXN-RAMNet</span>
+        <span class="project-card__repo">GitHub · AjaySoniDev/VXN-RAMNet</span>
       </a>
 
-      <a class="project" href="https://github.com/AjaySoniDev/VeriTrustLab" target="_blank" rel="noopener noreferrer">
-        <div class="project-top"><span class="badge">Active prototype</span><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span></div>
+      <a class="project-card reveal" style="--delay: 200ms" href="https://github.com/AjaySoniDev/VeriTrustLab" target="_blank" rel="noopener noreferrer">
+        <div class="project-card__top">
+          <span class="project-badge">Active prototype</span>
+          <span class="project-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+          </span>
+        </div>
         <h2>VeriTrustLab</h2>
         <p>Email threat detection, infrastructure analysis, forensic intelligence, and provenance-aware evidence workflows.</p>
-        <span class="repo">GitHub · AjaySoniDev/VeriTrustLab</span>
+        <span class="project-card__repo">GitHub · AjaySoniDev/VeriTrustLab</span>
       </a>
 
-      <a class="project" href="https://github.com/AjaySoniDev/AI-DS-100" target="_blank" rel="noopener noreferrer">
-        <div class="project-top"><span class="badge">Project lab</span><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span></div>
+      <a class="project-card reveal" style="--delay: 260ms" href="https://github.com/AjaySoniDev/AI-DS-100" target="_blank" rel="noopener noreferrer">
+        <div class="project-card__top">
+          <span class="project-badge">Project lab</span>
+          <span class="project-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+          </span>
+        </div>
         <h2>AI-DS-100</h2>
         <p>Structured notebook-based applied AI and Data Science project collection for practical learning and portfolio work.</p>
-        <span class="repo">GitHub · AjaySoniDev/AI-DS-100</span>
+        <span class="project-card__repo">GitHub · AjaySoniDev/AI-DS-100</span>
       </a>
 
-      <a class="project" href="https://github.com/AjaySoniDev/AdversarialPrompt-Scanner" target="_blank" rel="noopener noreferrer">
-        <div class="project-top"><span class="badge">AI security</span><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span></div>
+      <a class="project-card reveal" style="--delay: 320ms" href="https://github.com/AjaySoniDev/AdversarialPrompt-Scanner" target="_blank" rel="noopener noreferrer">
+        <div class="project-card__top">
+          <span class="project-badge">AI security</span>
+          <span class="project-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+          </span>
+        </div>
         <h2>AdversarialPrompt-Scanner</h2>
         <p>Prompt-injection and adversarial-prompt scanning workflow for protecting downstream LLM interactions.</p>
-        <span class="repo">GitHub · AjaySoniDev/AdversarialPrompt-Scanner</span>
+        <span class="project-card__repo">GitHub · AjaySoniDev/AdversarialPrompt-Scanner</span>
       </a>
 
-      <a class="project" href="https://github.com/AjaySoniDev/Waste-Segmentation-CNN" target="_blank" rel="noopener noreferrer">
-        <div class="project-top"><span class="badge">CV prototype</span><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span></div>
+      <a class="project-card reveal" style="--delay: 380ms" href="https://github.com/AjaySoniDev/Waste-Segmentation-CNN" target="_blank" rel="noopener noreferrer">
+        <div class="project-card__top">
+          <span class="project-badge">CV prototype</span>
+          <span class="project-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+          </span>
+        </div>
         <h2>Waste-Segmentation-CNN</h2>
         <p>Smart waste classification and route-optimization educational prototype built around image classification.</p>
-        <span class="repo">GitHub · AjaySoniDev/Waste-Segmentation-CNN</span>
+        <span class="project-card__repo">GitHub · AjaySoniDev/Waste-Segmentation-CNN</span>
       </a>
 
-      <a class="project" href="https://github.com/AjaySoniDev/PerceptronX-Lib" target="_blank" rel="noopener noreferrer">
-        <div class="project-top"><span class="badge">Learning library</span><span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span></div>
+      <a class="project-card reveal" style="--delay: 440ms" href="https://github.com/AjaySoniDev/PerceptronX-Lib" target="_blank" rel="noopener noreferrer">
+        <div class="project-card__top">
+          <span class="project-badge">Learning library</span>
+          <span class="project-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+          </span>
+        </div>
         <h2>PerceptronX-Lib</h2>
         <p>Custom Python perceptron learning library covering training, scaling, prediction, and evaluation fundamentals.</p>
-        <span class="repo">GitHub · AjaySoniDev/PerceptronX-Lib</span>
+        <span class="project-card__repo">GitHub · AjaySoniDev/PerceptronX-Lib</span>
       </a>
     </section>
 
-    <footer class="projects-footer" aria-label="Social links">
-      <nav class="projects-socials" aria-label="Ajay Soni social links">
-        <a class="social-button" href="mailto:officialprofessionalmail@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3.5 5.5h17v13h-17z"/><path d="m4.5 7 7.5 6 7.5-6"/></svg></a>
-        <a class="social-button" href="https://www.linkedin.com/in/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.34 7.43a2.06 2.06 0 1 0 0-4.12 2.06 2.06 0 0 0 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Zm5.79 0h3.55v-5.67c0-1.49.28-2.94 2.14-2.94 1.82 0 1.85 1.71 1.85 3.04v5.57h3.55v-6.29c0-3.09-.67-5.45-4.27-5.45-1.73 0-2.89.95-3.37 1.85h-.05V9H9.35v11.45Z"/></svg></a>
-        <a class="social-button" href="https://github.com/AjaySoniDev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" class="brand-fill"><path d="M12 2.25a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47v-1.86c-2.72.59-3.3-1.16-3.3-1.16-.44-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.98.07 1.5 1.01 1.5 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.32-2.17-.25-4.46-1.09-4.46-4.82 0-1.06.38-1.93 1-2.61-.1-.25-.43-1.24.1-2.58 0 0 .82-.26 2.68 1a9.25 9.25 0 0 1 4.88 0c1.86-1.26 2.67-1 2.67-1 .54 1.34.2 2.33.1 2.58.63.68 1.01 1.55 1.01 2.61 0 3.75-2.29 4.57-4.47 4.81.35.3.66.9.66 1.82v2.7c0 .26.18.57.67.47A9.75 9.75 0 0 0 12 2.25Z"/></svg></a>
-        <a class="social-button" href="https://www.instagram.com/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <footer class="projects-footer reveal" style="--delay: 480ms" aria-label="Social links">
+      <nav class="social-footer" aria-label="Ajay Soni social links">
+        <a class="social-button" href="mailto:officialprofessionalmail@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3.5 5.5h17v13h-17z" />
+            <path d="m4.5 7 7.5 6 7.5-6" />
+          </svg>
+        </a>
+        <a class="social-button" href="https://www.linkedin.com/in/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" class="brand-fill" aria-hidden="true">
+            <path d="M5.34 7.43a2.06 2.06 0 1 0 0-4.12 2.06 2.06 0 0 0 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Zm5.79 0h3.55v-5.67c0-1.49.28-2.94 2.14-2.94 1.82 0 1.85 1.71 1.85 3.04v5.57h3.55v-6.29c0-3.09-.67-5.45-4.27-5.45-1.73 0-2.89.95-3.37 1.85h-.05V9H9.35v11.45Z" />
+          </svg>
+        </a>
+        <a class="social-button" href="https://github.com/AjaySoniDev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" class="brand-fill" aria-hidden="true">
+            <path d="M12 2.25a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47v-1.86c-2.72.59-3.3-1.16-3.3-1.16-.44-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.98.07 1.5 1.01 1.5 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.32-2.17-.25-4.46-1.09-4.46-4.82 0-1.06.38-1.93 1-2.61-.1-.25-.43-1.24.1-2.58 0 0 .82-.26 2.68 1a9.25 9.25 0 0 1 4.88 0c1.86-1.26 2.67-1 2.67-1 .54 1.34.2 2.33.1 2.58.63.68 1.01 1.55 1.01 2.61 0 3.75-2.29 4.57-4.47 4.81.35.3.66.9.66 1.82v2.7c0 .26.18.57.67.47A9.75 9.75 0 0 0 12 2.25Z" />
+          </svg>
+        </a>
+        <a class="social-button" href="https://www.instagram.com/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" rx="4.5" />
+            <circle cx="12" cy="12" r="3.5" />
+            <circle cx="17.4" cy="6.7" r="1" class="dot-fill" />
+          </svg>
+        </a>
       </nav>
     </footer>
   </main>

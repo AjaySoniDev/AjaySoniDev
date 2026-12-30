@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#eaf8f1" />
-  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta name="color-scheme" content="dark" />
   <title>Ajay Soni | Applied AI/ML &amp; Computer Vision Systems Builder</title>
   <meta name="description" content="Ajay Soni is an Applied AI/ML &amp; Computer Vision Systems Builder focused on practical ML systems, computer vision, AI systems, and product engineering. SAS Certified Associate. Explore GitHub, LinkedIn, resume, DevArise, projects, and professional contact links." />
   <meta name="author" content="Ajay Soni" />
@@ -18,7 +18,7 @@
   <link rel="canonical" href="https://www.ajaysonidev.site/" />
   <link rel="icon" href="/profile-search-icon.png" type="image/png" sizes="96x96" fetchpriority="high" />
   <link rel="apple-touch-icon" href="/assets/profile.jpg?v=20260923-searchicon1" sizes="320x320" />
-  <link rel="manifest" href="/site.webmanifest?v=20260923-searchicon1" />
+  <link rel="manifest" href="/site.webmanifest?v=20261230-dark1" />
 
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Ajay Soni" />
@@ -115,244 +115,231 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
-  <style>
-    :root {
-      --card: linear-gradient(135deg, rgba(255,255,255,.95), rgba(239,249,245,.88));
-      --card-hover: linear-gradient(135deg, rgba(255,255,255,.98), rgba(235,248,242,.94));
-      --card-border: rgba(50,119,94,.22);
-      --glass: rgba(255,255,255,.82);
-      --glass-strong: rgba(255,255,255,.95);
-      --shadow: 0 18px 44px rgba(35,88,70,.14);
-      --shadow-soft: 0 9px 26px rgba(35,88,70,.10);
-    }
-    body {
-      background:
-        radial-gradient(95% 58% at -8% 5%, rgba(86,215,173,.24), transparent 58%),
-        radial-gradient(78% 54% at 108% 11%, rgba(111,190,210,.20), transparent 60%),
-        radial-gradient(78% 58% at 9% 88%, rgba(74,205,158,.18), transparent 64%),
-        radial-gradient(60% 46% at 86% 75%, rgba(255,255,255,.58), transparent 70%),
-        linear-gradient(150deg, #f8fcfa 0%, #edf9f4 46%, #dff3e9 100%);
-    }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background-image: radial-gradient(circle, rgba(42,116,90,.13) .55px, transparent .7px);
-      background-size: 18px 18px;
-      opacity: .23;
-      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
-      mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
-    }
-    .ambient { filter: blur(92px); opacity: .67; }
-    .ambient--one { width: 340px; height: 340px; background: rgba(77,211,163,.26); }
-    .ambient--two { width: 310px; height: 310px; background: rgba(106,190,204,.23); }
-    .ambient--three { width: 370px; height: 370px; background: rgba(64,194,145,.20); }
 
-    .link-list { gap: clamp(6px, .95dvh, 9px); margin-top: clamp(14px, 2.2dvh, 22px); }
-    .link-card {
-      min-height: clamp(56px, 7.6dvh, 66px);
-      border-color: var(--card-border);
-      box-shadow: 0 1px 0 rgba(255,255,255,.90) inset, 0 1px 0 rgba(34,91,70,.05), 0 14px 34px rgba(34,87,69,.11), 0 4px 12px rgba(34,87,69,.045);
-    }
-    .link-card::after { background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.06) 48%, transparent 72%); opacity: .92; }
-    .icon-box { box-shadow: 0 5px 15px rgba(47,101,81,.085), 0 1px 0 rgba(255,255,255,.55) inset; }
-    .icon-box--resume { color: #4f7f6d; background: rgba(220,239,232,.90); }
-    .icon-box--resume svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .icon-box--devarise { background: #050505; padding: 6px 4px; overflow: hidden; }
-    .icon-box--devarise img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 7px; }
+  <link rel="stylesheet" href="/styles.css?v=20261230-dark1" />
+  <link rel="stylesheet" href="/portfolio-enhancements.css?v=20261230-dark1" />
+  <link rel="stylesheet" href="/desktop-responsive.css?v=20261230-dark1" />
+  <noscript><style>.reveal{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
 
-    .social-button { border-color: rgba(58,119,96,.16); background: rgba(255,255,255,.86); box-shadow: 0 7px 22px rgba(35,88,70,.11), 0 1px 0 rgba(255,255,255,.70) inset; }
-    .icon-box--linkedin svg { width: 25px; height: 25px; overflow: visible; }
-    .social-button[aria-label="LinkedIn"] { color: var(--muted); }
-    .social-button[aria-label="LinkedIn"]:hover { color: var(--accent); }
-    .social-button[aria-label="LinkedIn"] svg { width: 20px; height: 20px; overflow: visible; fill: currentColor; stroke: none; }
-
-    .copy-button { min-width: 52px; height: 27px; padding-inline: 9px; }
-    .copy-label { font-size: .70rem; }
-    .copy-check { width: 14px; height: 14px; }
-
-    @media (max-width: 430px) {
-      .page-shell { padding-top: max(clamp(24px, 3.8dvh, 34px), env(safe-area-inset-top)); padding-bottom: max(76px, calc(env(safe-area-inset-bottom) + 68px)); }
-      .avatar-wrap { width: clamp(102px, 13dvh, 116px); height: clamp(102px, 13dvh, 116px); margin-bottom: clamp(10px, 1.45dvh, 14px); }
-      .profile-handle { margin-top: 4px; }
-      .profile-headline { margin-top: clamp(6px, .9dvh, 9px); }
-      .email-line { margin-top: clamp(7px, 1.05dvh, 10px); }
-      .link-list { margin-top: clamp(14px, 2dvh, 20px); }
-      .link-card { grid-template-columns: 43px minmax(0,1fr) 23px; min-height: clamp(54px, 7.2dvh, 62px); padding: 6px 12px; gap: 10px; border-radius: 16px; }
-      .icon-box { width: 43px; height: 43px; border-radius: 12px; }
-      .icon-box svg { width: 24px; height: 24px; }
-      .icon-box--linkedin svg { width: 23px; height: 23px; }
-      .link-title { font-size: clamp(.88rem, 3.55vw, .99rem); }
-      .link-subtitle { font-size: clamp(.69rem, 2.95vw, .82rem); }
-      .link-arrow, .link-arrow svg { width: 21px; height: 21px; }
-    }
-
-    @media (max-width: 430px) and (max-height: 820px) {
-      .page-shell { padding-top: max(22px, env(safe-area-inset-top)); padding-bottom: max(70px, calc(env(safe-area-inset-bottom) + 64px)); }
-      .avatar-wrap { width: 100px; height: 100px; margin-bottom: 9px; }
-      .profile-name { font-size: 1.45rem; }
-      .profile-handle { font-size: .92rem; margin-top: 4px; }
-      .profile-headline { margin-top: 6px; font-size: .83rem; line-height: 1.36; }
-      .email-line { margin-top: 7px; }
-      .email-address { font-size: .74rem; }
-      .link-list { margin-top: 12px; gap: 6px; }
-      .link-card { min-height: 53px; grid-template-columns: 40px minmax(0,1fr) 21px; padding: 5px 10px; gap: 9px; border-radius: 15px; }
-      .icon-box { width: 40px; height: 40px; border-radius: 11px; }
-      .icon-box svg { width: 23px; height: 23px; }
-      .link-title { font-size: .88rem; }
-      .link-subtitle { font-size: .70rem; }
-      .social-footer { gap: 7px; }
-      .social-button { width: 39px; height: 39px; }
-      .theme-icon { width: 18px; height: 18px; }
-    }
-
-    @media (max-width: 430px) and (max-height: 700px) {
-      .page-shell { padding-top: max(24px, env(safe-area-inset-top)); }
-      .avatar-wrap { width: 90px; height: 90px; margin-bottom: 7px; }
-      .status-dot { width: 15px; height: 15px; bottom: 4px; }
-      .profile-name { font-size: 1.37rem; }
-      .profile-handle { font-size: .86rem; margin-top: 3px; }
-      .profile-headline { margin-top: 5px; font-size: .77rem; line-height: 1.3; }
-      .email-line { margin-top: 5px; }
-      .copy-button { min-width: 48px; height: 25px; }
-      .link-list { margin-top: 10px; gap: 5px; }
-      .link-card { min-height: 50px; grid-template-columns: 39px minmax(0,1fr) 20px; padding: 4px 9px; gap: 8px; border-radius: 14px; }
-      .icon-box { width: 39px; height: 39px; border-radius: 10px; }
-      .icon-box svg { width: 22px; height: 22px; }
-      .link-title { font-size: .85rem; }
-      .link-subtitle { font-size: .68rem; }
-      .social-button { width: 36px; height: 36px; }
-    }
-
-    @media (max-width: 430px) and (max-height: 640px) {
-      .page-shell { padding-top: max(16px, env(safe-area-inset-top)); padding-bottom: max(64px, calc(env(safe-area-inset-bottom) + 58px)); }
-      .avatar-wrap { width: 80px; height: 80px; margin-bottom: 5px; }
-      .status-dot { width: 14px; height: 14px; bottom: 3px; }
-      .profile-name { font-size: 1.30rem; }
-      .profile-handle { font-size: .81rem; margin-top: 2px; }
-      .profile-headline { margin-top: 4px; font-size: .72rem; line-height: 1.25; }
-      .email-line { margin-top: 4px; }
-      .email-address { font-size: .70rem; }
-      .copy-button { min-width: 46px; height: 24px; }
-      .link-list { margin-top: 7px; gap: 4px; }
-      .link-card { min-height: 46px; grid-template-columns: 36px minmax(0,1fr) 19px; padding: 4px 8px; gap: 7px; border-radius: 13px; }
-      .icon-box { width: 36px; height: 36px; border-radius: 10px; }
-      .icon-box svg { width: 20px; height: 20px; }
-      .link-title { font-size: .80rem; }
-      .link-subtitle { font-size: .63rem; }
-      .social-button { width: 34px; height: 34px; }
-    }
-
-    @media (max-width: 355px) {
-      .copy-button { min-width: 48px; height: 25px; padding-inline: 8px; }
-      .link-card { gap: 8px; padding-inline: 9px; }
-    }
-
-    @media (orientation: landscape) and (max-height: 560px) and (min-width: 560px) {
-      .page-shell { width: min(calc(100% - 40px), 760px); padding-top: 12px; }
-      .avatar-wrap { width: 76px; height: 76px; margin-bottom: 5px; }
-      .profile-headline { margin-top: 4px; }
-      .email-line { margin-top: 4px; }
-      .link-list { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px; margin-top: 8px; }
-      .link-card { min-height: 48px; }
-    }
-  </style>
-  <script src="/app.js" defer></script>
+  <script src="/app.js?v=20261230-dark1" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#links">Skip to links</a>
+
   <div class="ambient ambient--one" aria-hidden="true"></div>
   <div class="ambient ambient--two" aria-hidden="true"></div>
   <div class="ambient ambient--three" aria-hidden="true"></div>
 
-  <button class="image-viewer-trigger" id="imageViewerTrigger" type="button" aria-label="Open featured image" aria-controls="imageViewer" aria-expanded="false" title="View image">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 7l-1.41-1.41-6.34 6.34 1.41 1.41L18 7zm4.24-1.41L11.66 16.17 7.48 12l-1.41 1.41L11.66 19l12-12-1.42-1.41zM.41 13.41L6 19l1.41-1.41L1.83 12 .41 13.41z"/></svg>
+  <button
+    class="image-viewer-trigger"
+    id="imageViewerTrigger"
+    type="button"
+    aria-label="Open featured image"
+    aria-controls="imageViewer"
+    aria-expanded="false"
+    title="View image"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 7l-1.41-1.41-6.34 6.34 1.41 1.41L18 7zm4.24-1.41L11.66 16.17 7.48 12l-1.41 1.41L11.66 19l12-12-1.42-1.41zM.41 13.41L6 19l1.41-1.41L1.83 12 .41 13.41z" />
+    </svg>
   </button>
 
-  <div class="image-viewer" id="imageViewer" role="dialog" aria-modal="true" aria-label="Featured image" hidden>
+  <div
+    class="image-viewer"
+    id="imageViewer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Featured image"
+    hidden
+  >
     <div class="image-viewer__backdrop" data-image-viewer-close aria-hidden="true"></div>
     <div class="image-viewer__panel" role="document">
-      <img class="image-viewer__image" id="imageViewerImage" data-src="/assets/image.jpg" alt="Ajay Soni featured image" decoding="async" />
-      <button class="image-viewer__close" id="imageViewerClose" type="button" aria-label="Close image viewer">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      <img
+        class="image-viewer__image"
+        id="imageViewerImage"
+        data-src="/assets/image.jpg"
+        alt="Ajay Soni featured image"
+        decoding="async"
+      />
+      <button
+        class="image-viewer__close"
+        id="imageViewerClose"
+        type="button"
+        aria-label="Close image viewer"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
       </button>
     </div>
   </div>
 
-
   <main class="page-shell">
-    <section class="profile" aria-labelledby="profile-name">
+    <header class="profile" aria-labelledby="profile-name">
       <div class="avatar-wrap reveal" style="--delay: 40ms">
         <div class="avatar-ring">
-          <img class="avatar" src="/assets/profile.jpg" alt="Ajay Soni" width="1200" height="1200" loading="eager" decoding="async" />
+          <img
+            class="avatar"
+            src="/assets/profile.jpg"
+            alt="Ajay Soni"
+            width="320"
+            height="320"
+            loading="eager"
+            decoding="async"
+          />
         </div>
-        <span class="status-dot" aria-label="Available" title="Available"></span>
+        <span class="status-dot" role="img" aria-label="Available" title="Available"></span>
       </div>
-      <h1 id="profile-name" class="profile-name reveal" style="--delay: 90ms">Ajay Soni</h1>
-      <p class="profile-handle reveal" style="--delay: 130ms">@ajaysonidev</p>
-      <p class="profile-headline reveal" style="--delay: 170ms">Applied AI/ML &amp; Computer Vision Systems Builder</p>
-      <div class="email-line reveal" style="--delay: 210ms">
+
+      <h1 id="profile-name" class="profile-name reveal" style="--delay: 110ms">Ajay Soni</h1>
+      <p class="profile-handle reveal" style="--delay: 160ms">@ajaysonidev</p>
+      <p class="profile-headline reveal" style="--delay: 210ms">Applied AI/ML &amp; Computer Vision Systems Builder</p>
+
+      <div class="email-line reveal" style="--delay: 260ms">
         <a class="email-address" href="mailto:officialprofessionalmail@gmail.com">officialprofessionalmail@gmail.com</a>
-        <button class="copy-button" id="copyEmail" type="button" data-email="officialprofessionalmail@gmail.com" aria-label="Copy email address">
+        <button
+          class="copy-button"
+          id="copyEmail"
+          type="button"
+          data-email="officialprofessionalmail@gmail.com"
+          aria-label="Copy email address"
+        >
           <span class="copy-label">Copy</span>
-          <svg class="copy-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+          <svg class="copy-check" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m5 12 4 4L19 6" />
+          </svg>
         </button>
       </div>
-    </section>
+    </header>
 
-    <nav class="link-list" aria-label="Ajay Soni links">
-      <a class="link-card projects-card reveal" style="--delay: 250ms" href="/projects.html" aria-label="Explore Ajay Soni projects">
-        <span class="icon-box icon-box--projects" aria-hidden="true"><img class="card-brand-icon card-brand-icon--projects" src="/assets/projects-icon-black.svg" alt="" width="24" height="24" decoding="async" /></span>
-        <span class="link-copy"><span class="link-title">Projects</span><span class="link-subtitle">Explore my work</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
-      </a>
-
-      <a class="link-card reveal" style="--delay: 290ms" href="https://github.com/AjaySoniDev" target="_blank" rel="noopener noreferrer" aria-label="Open Ajay Soni on GitHub">
-        <span class="icon-box icon-box--github" aria-hidden="true"><svg viewBox="0 0 24 24" class="brand-fill"><path d="M12 2.25a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47v-1.86c-2.72.59-3.3-1.16-3.3-1.16-.44-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.98.07 1.5 1.01 1.5 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.32-2.17-.25-4.46-1.09-4.46-4.82 0-1.06.38-1.93 1-2.61-.1-.25-.43-1.24.1-2.58 0 0 .82-.26 2.68 1a9.25 9.25 0 0 1 4.88 0c1.86-1.26 2.67-1 2.67-1 .54 1.34.2 2.33.1 2.58.63.68 1.01 1.55 1.01 2.61 0 3.75-2.29 4.57-4.47 4.81.35.3.66.9.66 1.82v2.7c0 .26.18.57.67.47A9.75 9.75 0 0 0 12 2.25Z"/></svg></span>
-        <span class="link-copy"><span class="link-title">GitHub</span><span class="link-subtitle">Code &amp; open-source work</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
-      </a>
-
-      <a class="link-card reveal" style="--delay: 330ms" href="https://www.linkedin.com/in/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Open Ajay Soni on LinkedIn">
-        <span class="icon-box icon-box--linkedin" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="2.2" fill="currentColor"/><circle cx="8.05" cy="8.05" r="1.25" fill="#ffffff"/><rect x="6.9" y="10.3" width="2.3" height="7.05" rx=".18" fill="#ffffff"/><path d="M11.15 10.3h2.22v.97c.58-.78 1.43-1.25 2.54-1.25 2.05 0 3.05 1.31 3.05 3.75v3.58h-2.34v-3.28c0-1.36-.43-2.05-1.39-2.05-1.08 0-1.74.77-1.74 2.25v3.08h-2.34z" fill="#ffffff"/></svg>
+    <nav class="link-list" id="links" aria-label="Ajay Soni links">
+      <a class="link-card projects-card reveal" style="--delay: 310ms" href="/projects.html" aria-label="Explore Ajay Soni projects">
+        <span class="icon-box icon-box--projects" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" />
+          </svg>
         </span>
-        <span class="link-copy"><span class="link-title">LinkedIn</span><span class="link-subtitle">Professional profile</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
+        <span class="link-copy">
+          <span class="link-title">Projects</span>
+          <span class="link-subtitle">Explore my work</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
       </a>
 
-      <a class="link-card resume-card reveal" style="--delay: 370ms" href="/Resume.pdf" download="Ajay-Soni-Resume.pdf" aria-label="Download Ajay Soni resume PDF">
-        <span class="icon-box icon-box--resume" aria-hidden="true"><img class="card-brand-icon card-brand-icon--pdf" src="https://www.adobe.com/legal/permissions/media_137d7920c854aa7ddae37a3e4364ea34c6ebc5e8f.png" alt="" width="24" height="24" decoding="async" referrerpolicy="no-referrer" /></span>
-        <span class="link-copy"><span class="link-title">Download Resume</span><span class="link-subtitle">Resume.pdf · PDF</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
+      <a class="link-card reveal" style="--delay: 360ms" href="https://github.com/AjaySoniDev" target="_blank" rel="noopener noreferrer" aria-label="Open Ajay Soni on GitHub">
+        <span class="icon-box icon-box--github" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="brand-fill">
+            <path d="M12 2.25a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47v-1.86c-2.72.59-3.3-1.16-3.3-1.16-.44-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.98.07 1.5 1.01 1.5 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.32-2.17-.25-4.46-1.09-4.46-4.82 0-1.06.38-1.93 1-2.61-.1-.25-.43-1.24.1-2.58 0 0 .82-.26 2.68 1a9.25 9.25 0 0 1 4.88 0c1.86-1.26 2.67-1 2.67-1 .54 1.34.2 2.33.1 2.58.63.68 1.01 1.55 1.01 2.61 0 3.75-2.29 4.57-4.47 4.81.35.3.66.9.66 1.82v2.7c0 .26.18.57.67.47A9.75 9.75 0 0 0 12 2.25Z" />
+          </svg>
+        </span>
+        <span class="link-copy">
+          <span class="link-title">GitHub</span>
+          <span class="link-subtitle">Code &amp; open-source work</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
       </a>
 
-      <a class="link-card devarise-card reveal" style="--delay: 410ms" href="https://devarise.in/" target="_blank" rel="noopener noreferrer" aria-label="Open DevArise platform">
-        <span class="icon-box icon-box--devarise" aria-hidden="true"><img src="/assets/devarise-logo.svg" alt="" width="320" height="110" loading="eager" decoding="async" /></span>
-        <span class="link-copy"><span class="link-title">DevArise Platform</span><span class="link-subtitle">DevArise.in</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
+      <a class="link-card reveal" style="--delay: 410ms" href="https://www.linkedin.com/in/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Open Ajay Soni on LinkedIn">
+        <span class="icon-box icon-box--linkedin" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <rect x="3.25" y="3.25" width="17.5" height="17.5" rx="2.8" fill="currentColor" />
+            <circle cx="8.05" cy="8.05" r="1.25" fill="#ffffff" />
+            <rect x="6.9" y="10.3" width="2.3" height="7.05" rx="0.2" fill="#ffffff" />
+            <path d="M11.15 10.3h2.22v.97c.58-.78 1.43-1.25 2.54-1.25 2.05 0 3.05 1.31 3.05 3.75v3.58h-2.34v-3.28c0-1.36-.43-2.05-1.39-2.05-1.08 0-1.74.77-1.74 2.25v3.08h-2.34z" fill="#ffffff" />
+          </svg>
+        </span>
+        <span class="link-copy">
+          <span class="link-title">LinkedIn</span>
+          <span class="link-subtitle">Professional profile</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
       </a>
 
-      <a class="link-card reveal" style="--delay: 450ms" href="mailto:officialprofessionalmail@gmail.com" aria-label="Email Ajay Soni">
-        <span class="icon-box icon-box--email" aria-hidden="true"><img class="card-brand-icon card-brand-icon--gmail" src="/assets/gmail-official.svg" alt="" width="30" height="30" decoding="async" /></span>
-        <span class="link-copy"><span class="link-title">Email</span><span class="link-subtitle">officialprofessionalmail@gmail.com</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
+      <a class="link-card resume-card reveal" style="--delay: 460ms" href="/Resume.pdf" download="Ajay-Soni-Resume.pdf" aria-label="Download Ajay Soni resume PDF">
+        <span class="icon-box icon-box--resume" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M20 2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8.5 7.5c0 .83-.67 1.5-1.5 1.5H9v2H7.5V7H10c.83 0 1.5.67 1.5 1.5v1zm5 2c0 .83-.67 1.5-1.5 1.5h-2.5V7H15c.83 0 1.5.67 1.5 1.5v3zm4-3H19v1h1.5V11H19v2h-1.5V7h3v1.5zM9 9.5h1v-1H9v1zM4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm10 5.5h1v-3h-1v3z" />
+          </svg>
+        </span>
+        <span class="link-copy">
+          <span class="link-title">Download Resume</span>
+          <span class="link-subtitle">Resume.pdf · PDF</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
       </a>
 
-      <a class="link-card reveal" style="--delay: 490ms" href="https://www.instagram.com/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Open Ajay Soni on Instagram">
-        <span class="icon-box icon-box--instagram" aria-hidden="true"><img class="card-brand-icon card-brand-icon--instagram" src="/assets/instagram-official.svg" alt="" width="28" height="28" decoding="async" /></span>
-        <span class="link-copy"><span class="link-title">Instagram</span><span class="link-subtitle">@ajaysonidev</span></span>
-        <span class="link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5"/></svg></span>
+      <a class="link-card devarise-card reveal" style="--delay: 510ms" href="https://devarise.in/" target="_blank" rel="noopener noreferrer" aria-label="Open DevArise platform">
+        <span class="icon-box icon-box--devarise" aria-hidden="true">
+          <img src="/assets/devarise-logo.svg" alt="" width="320" height="110" loading="eager" decoding="async" />
+        </span>
+        <span class="link-copy">
+          <span class="link-title">DevArise Platform</span>
+          <span class="link-subtitle">DevArise.in</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
+      </a>
+
+      <a class="link-card reveal" style="--delay: 560ms" href="mailto:officialprofessionalmail@gmail.com" aria-label="Email Ajay Soni">
+        <span class="icon-box icon-box--email" aria-hidden="true">
+          <img class="card-brand-icon card-brand-icon--gmail" src="/assets/gmail-official.svg" alt="" width="24" height="24" decoding="async" />
+        </span>
+        <span class="link-copy">
+          <span class="link-title">Email</span>
+          <span class="link-subtitle">officialprofessionalmail@gmail.com</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
+      </a>
+
+      <a class="link-card reveal" style="--delay: 610ms" href="https://www.instagram.com/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Open Ajay Soni on Instagram">
+        <span class="icon-box icon-box--instagram" aria-hidden="true">
+          <img class="card-brand-icon card-brand-icon--instagram" src="/assets/instagram-official.svg" alt="" width="24" height="24" decoding="async" />
+        </span>
+        <span class="link-copy">
+          <span class="link-title">Instagram</span>
+          <span class="link-subtitle">@ajaysonidev</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M14 7l5 5-5 5" /></svg>
+        </span>
       </a>
     </nav>
 
-    <footer class="social-footer reveal" style="--delay: 540ms" aria-label="Social links">
-      <a class="social-button" href="mailto:officialprofessionalmail@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3.5 5.5h17v13h-17z"/><path d="m4.5 7 7.5 6 7.5-6"/></svg></a>
-      <a class="social-button" href="https://www.linkedin.com/in/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.34 7.43a2.06 2.06 0 1 0 0-4.12 2.06 2.06 0 0 0 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Zm5.79 0h3.55v-5.67c0-1.49.28-2.94 2.14-2.94 1.82 0 1.85 1.71 1.85 3.04v5.57h3.55v-6.29c0-3.09-.67-5.45-4.27-5.45-1.73 0-2.89.95-3.37 1.85h-.05V9H9.35v11.45Z"/></svg></a>
-      <a class="social-button" href="https://github.com/AjaySoniDev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" class="brand-fill"><path d="M12 2.25a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47v-1.86c-2.72.59-3.3-1.16-3.3-1.16-.44-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.98.07 1.5 1.01 1.5 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.32-2.17-.25-4.46-1.09-4.46-4.82 0-1.06.38-1.93 1-2.61-.1-.25-.43-1.24.1-2.58 0 0 .82-.26 2.68 1a9.25 9.25 0 0 1 4.88 0c1.86-1.26 2.67-1 2.67-1 .54 1.34.2 2.33.1 2.58.63.68 1.01 1.55 1.01 2.61 0 3.75-2.29 4.57-4.47 4.81.35.3.66.9.66 1.82v2.7c0 .26.18.57.67.47A9.75 9.75 0 0 0 12 2.25Z"/></svg></a>
-      <a class="social-button" href="https://www.instagram.com/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.4" cy="6.7" r="1" class="dot-fill"/></svg></a>
+    <footer class="social-footer reveal" style="--delay: 680ms" aria-label="Social links">
+      <a class="social-button" href="mailto:officialprofessionalmail@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3.5 5.5h17v13h-17z" />
+          <path d="m4.5 7 7.5 6 7.5-6" />
+        </svg>
+      </a>
+      <a class="social-button" href="https://www.linkedin.com/in/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" class="brand-fill" aria-hidden="true">
+          <path d="M5.34 7.43a2.06 2.06 0 1 0 0-4.12 2.06 2.06 0 0 0 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Zm5.79 0h3.55v-5.67c0-1.49.28-2.94 2.14-2.94 1.82 0 1.85 1.71 1.85 3.04v5.57h3.55v-6.29c0-3.09-.67-5.45-4.27-5.45-1.73 0-2.89.95-3.37 1.85h-.05V9H9.35v11.45Z" />
+        </svg>
+      </a>
+      <a class="social-button" href="https://github.com/AjaySoniDev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" class="brand-fill" aria-hidden="true">
+          <path d="M12 2.25a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47v-1.86c-2.72.59-3.3-1.16-3.3-1.16-.44-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.98.07 1.5 1.01 1.5 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.62-1.32-2.17-.25-4.46-1.09-4.46-4.82 0-1.06.38-1.93 1-2.61-.1-.25-.43-1.24.1-2.58 0 0 .82-.26 2.68 1a9.25 9.25 0 0 1 4.88 0c1.86-1.26 2.67-1 2.67-1 .54 1.34.2 2.33.1 2.58.63.68 1.01 1.55 1.01 2.61 0 3.75-2.29 4.57-4.47 4.81.35.3.66.9.66 1.82v2.7c0 .26.18.57.67.47A9.75 9.75 0 0 0 12 2.25Z" />
+        </svg>
+      </a>
+      <a class="social-button" href="https://www.instagram.com/ajaysonidev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="4" y="4" width="16" height="16" rx="4.5" />
+          <circle cx="12" cy="12" r="3.5" />
+          <circle cx="17.4" cy="6.7" r="1" class="dot-fill" />
+        </svg>
+      </a>
     </footer>
   </main>
 
