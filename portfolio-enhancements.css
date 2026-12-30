@@ -1,316 +1,79 @@
-/* ==========================================================================
-   Portfolio Enhancements — Dark Brand Icon Surfaces & Featured Image Viewer
-   ========================================================================== */
+/* Portfolio Enhancements — Dark Brand Icon Surfaces & Featured Image Viewer */
+.card-brand-icon { display: block; max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; user-select: none; }
 
-/* Card brand icon assets */
-.card-brand-icon {
-  display: block;
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  pointer-events: none;
-  user-select: none;
-}
+.icon-box--projects { color: var(--accent); background: rgba(52, 211, 153, 0.12); border-color: rgba(52, 211, 153, 0.24); }
+.icon-box--projects svg { width: 22px; height: 22px; fill: currentColor; }
+.link-card:hover .icon-box--projects { border-color: rgba(52, 211, 153, 0.44); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(52, 211, 153, 0.22); }
 
-/* Projects — Emerald dark glass */
-.icon-box--projects {
-  color: var(--accent);
-  background: rgba(52, 211, 153, 0.12);
-  border-color: rgba(52, 211, 153, 0.24);
-}
+.icon-box--github { color: #f3f4f6; background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.14); }
+.icon-box--github > svg { width: 25px; height: 25px; }
+.link-card:hover .icon-box--github { border-color: rgba(255, 255, 255, 0.28); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.50), 0 0 18px rgba(255, 255, 255, 0.12); }
 
-.icon-box--projects svg {
-  width: 22px;
-  height: 22px;
-  fill: currentColor;
-}
+.icon-box--linkedin { color: #1f80e0; background: rgba(10, 102, 194, 0.16); border-color: rgba(56, 152, 236, 0.26); }
+.icon-box--linkedin > svg { width: 24px; height: 24px; overflow: visible; }
+.link-card:hover .icon-box--linkedin { border-color: rgba(56, 152, 236, 0.46); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(31, 128, 224, 0.24); }
 
-.link-card:hover .icon-box--projects {
-  border-color: rgba(52, 211, 153, 0.44);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(52, 211, 153, 0.22);
-}
+.icon-box--resume { color: #f87171; background: rgba(239, 68, 68, 0.12); border-color: rgba(248, 113, 113, 0.24); }
+.icon-box--resume svg { width: 22px; height: 22px; fill: currentColor; }
+.link-card:hover .icon-box--resume { border-color: rgba(248, 113, 113, 0.44); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(239, 68, 68, 0.22); }
 
-/* GitHub — Elevated graphite dark glass */
-.icon-box--github {
-  color: #f3f4f6;
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.14);
-}
+.icon-box--devarise { padding: 3px 2px; overflow: hidden; background: #050505; border-color: rgba(255, 255, 255, 0.15); }
+.icon-box--devarise img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 6px; }
+.link-card:hover .icon-box--devarise { border-color: rgba(255, 255, 255, 0.30); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.54), 0 0 18px rgba(255, 255, 255, 0.10); }
 
-.icon-box--github > svg {
-  width: 25px;
-  height: 25px;
-}
+.icon-box--email { background: rgba(255, 255, 255, 0.065); border-color: rgba(255, 255, 255, 0.12); }
+.card-brand-icon--gmail { width: 22px; height: 22px; }
+.link-card:hover .icon-box--email { border-color: rgba(252, 65, 61, 0.34); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(252, 65, 61, 0.16); }
 
-.link-card:hover .icon-box--github {
-  border-color: rgba(255, 255, 255, 0.28);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.50), 0 0 18px rgba(255, 255, 255, 0.12);
-}
+.icon-box--instagram { background: rgba(225, 48, 108, 0.10); border-color: rgba(225, 48, 108, 0.22); }
+.card-brand-icon--instagram { width: 21px; height: 21px; }
+.link-card:hover .icon-box--instagram { border-color: rgba(252, 1, 216, 0.36); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(225, 48, 108, 0.22); }
 
-/* LinkedIn — Deep sapphire dark glass */
-.icon-box--linkedin {
-  color: #1f80e0;
-  background: rgba(10, 102, 194, 0.16);
-  border-color: rgba(56, 152, 236, 0.26);
-}
-
-.icon-box--linkedin > svg {
-  width: 24px;
-  height: 24px;
-  overflow: visible;
-}
-
-.link-card:hover .icon-box--linkedin {
-  border-color: rgba(56, 152, 236, 0.46);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(31, 128, 224, 0.24);
-}
-
-/* Resume (PDF) — Crimson dark glass */
-.icon-box--resume {
-  color: #f87171;
-  background: rgba(239, 68, 68, 0.12);
-  border-color: rgba(248, 113, 113, 0.24);
-}
-
-.icon-box--resume svg {
-  width: 22px;
-  height: 22px;
-  fill: currentColor;
-}
-
-.link-card:hover .icon-box--resume {
-  border-color: rgba(248, 113, 113, 0.44);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(239, 68, 68, 0.22);
-}
-
-/* DevArise — Pure obsidian tile blending naturally with wordmark */
-.icon-box--devarise {
-  padding: 3px 2px;
-  overflow: hidden;
-  background: #050505;
-  border-color: rgba(255, 255, 255, 0.15);
-}
-
-.icon-box--devarise img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  border-radius: 6px;
-}
-
-.link-card:hover .icon-box--devarise {
-  border-color: rgba(255, 255, 255, 0.30);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.54), 0 0 18px rgba(255, 255, 255, 0.10);
-}
-
-/* Email (Gmail) — Neutral dark glass showcasing multicolor glyph */
-.icon-box--email {
-  background: rgba(255, 255, 255, 0.065);
-  border-color: rgba(255, 255, 255, 0.12);
-}
-
-.card-brand-icon--gmail {
-  width: 22px;
-  height: 22px;
-}
-
-.link-card:hover .icon-box--email {
-  border-color: rgba(252, 65, 61, 0.34);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(252, 65, 61, 0.16);
-}
-
-/* Instagram — Subtle rose-violet dark glass */
-.icon-box--instagram {
-  background: rgba(225, 48, 108, 0.10);
-  border-color: rgba(225, 48, 108, 0.22);
-}
-
-.card-brand-icon--instagram {
-  width: 21px;
-  height: 21px;
-}
-
-.link-card:hover .icon-box--instagram {
-  border-color: rgba(252, 1, 216, 0.36);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), 0 0 18px rgba(225, 48, 108, 0.22);
-}
-
-/* Interactive 3D tilt polish */
-.link-card.is-tilting,
-.project-card.is-tilting {
-  transition:
-    border-color var(--dur-base) var(--ease-out),
-    background var(--dur-base) var(--ease-out),
-    box-shadow var(--dur-base) var(--ease-out);
+.link-card.is-tilting, .project-card.is-tilting {
+  transition: border-color var(--dur-base) var(--ease-out), background var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
   will-change: transform;
 }
 
-/* --------------------------------------------------------------------------
-   Featured Image Viewer Trigger & Lightbox Modal
-   -------------------------------------------------------------------------- */
-
 .image-viewer-trigger {
-  position: fixed;
-  top: max(18px, env(safe-area-inset-top));
-  right: max(18px, env(safe-area-inset-right));
-  z-index: 30;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  color: var(--accent-cool);
-  background: rgba(16, 18, 22, 0.72);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow: var(--inset-highlight), var(--shadow-sm);
-  cursor: pointer;
-  transition:
-    transform var(--dur-base) var(--ease-spring),
-    color var(--dur-fast) var(--ease-out),
-    border-color var(--dur-fast) var(--ease-out),
-    background var(--dur-fast) var(--ease-out),
-    box-shadow var(--dur-base) var(--ease-out);
+  position: fixed; top: max(18px, env(safe-area-inset-top)); right: max(18px, env(safe-area-inset-right)); z-index: 30;
+  display: grid; place-items: center; width: 40px; height: 40px; padding: 0;
+  border: 1px solid var(--border); border-radius: 50%; color: var(--accent-cool);
+  background: rgba(16, 18, 22, 0.90); box-shadow: var(--inset-highlight), var(--shadow-sm); cursor: pointer;
+  transition: transform var(--dur-base) var(--ease-spring), color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), background var(--dur-fast) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
 }
+.image-viewer-trigger:hover { transform: translateY(-1.5px) scale(1.06); color: #93c5fd; border-color: rgba(96, 165, 250, 0.42); background: rgba(24, 28, 36, 0.96); box-shadow: var(--inset-highlight-hover), 0 0 20px rgba(96, 165, 250, 0.22); }
+.image-viewer-trigger:active { transform: scale(0.94); }
+.image-viewer-trigger svg { width: 20px; height: 20px; fill: currentColor; stroke: none; }
 
-.image-viewer-trigger:hover {
-  transform: translateY(-1.5px) scale(1.06);
-  color: #93c5fd;
-  border-color: rgba(96, 165, 250, 0.42);
-  background: rgba(24, 28, 36, 0.88);
-  box-shadow: var(--inset-highlight-hover), 0 0 20px rgba(96, 165, 250, 0.22);
-}
-
-.image-viewer-trigger:active {
-  transform: scale(0.94);
-}
-
-.image-viewer-trigger svg {
-  width: 20px;
-  height: 20px;
-  fill: currentColor;
-  stroke: none;
-}
-
-.image-viewer[hidden] {
-  display: none;
-}
-
+.image-viewer[hidden] { display: none; }
 .image-viewer {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: grid;
-  place-items: center;
-  padding:
-    max(20px, env(safe-area-inset-top))
-    max(20px, env(safe-area-inset-right))
-    max(20px, env(safe-area-inset-bottom))
-    max(20px, env(safe-area-inset-left));
-  opacity: 0;
-  transition: opacity 220ms var(--ease-out);
+  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
+  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+  opacity: 0; transition: opacity 220ms var(--ease-out);
 }
-
-.image-viewer.is-open {
-  opacity: 1;
-}
-
-.image-viewer__backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(4, 5, 7, 0.78);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
+.image-viewer.is-open { opacity: 1; }
+.image-viewer__backdrop { position: absolute; inset: 0; background: rgba(4, 5, 7, 0.84); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .image-viewer__panel {
-  position: relative;
-  z-index: 1;
-  display: inline-flex;
-  width: min(90vw, calc(84dvh * var(--viewer-ratio, 0.686)), 520px);
-  max-width: 90vw;
-  max-height: 84dvh;
-  aspect-ratio: var(--viewer-aspect, 1080 / 1574);
-  overflow: visible;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 12px;
-  background: #0d0f12;
+  position: relative; z-index: 1; display: inline-flex;
+  width: min(90vw, calc(84dvh * var(--viewer-ratio, 0.686)), 520px); max-width: 90vw; max-height: 84dvh;
+  aspect-ratio: var(--viewer-aspect, 1080 / 1574); overflow: visible;
+  border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 12px; background: #0d0f12;
   box-shadow: 0 32px 84px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(52, 211, 153, 0.10);
-  transform: translateY(14px) scale(0.95);
-  transition: transform 280ms var(--ease-spring);
+  transform: translateY(14px) scale(0.95); transition: transform 280ms var(--ease-spring);
 }
-
-.image-viewer.is-open .image-viewer__panel {
-  transform: translateY(0) scale(1);
-}
-
-.image-viewer__image {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  border-radius: inherit;
-  background: #0d0f12;
-}
-
+.image-viewer.is-open .image-viewer__panel { transform: translateY(0) scale(1); }
+.image-viewer__image { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; background: #0d0f12; }
 .image-viewer__close {
-  position: absolute;
-  top: -46px;
-  right: 0;
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border: 1px solid var(--border-strong);
-  border-radius: 50%;
-  color: var(--text);
-  background: rgba(20, 23, 28, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.50);
-  cursor: pointer;
-  transition:
-    transform var(--dur-base) var(--ease-spring),
-    color var(--dur-fast) var(--ease-out),
-    border-color var(--dur-fast) var(--ease-out),
-    background var(--dur-fast) var(--ease-out);
+  position: absolute; top: -46px; right: 0; display: grid; place-items: center; width: 36px; height: 36px; padding: 0;
+  border: 1px solid var(--border-strong); border-radius: 50%; color: var(--text);
+  background: rgba(20, 23, 28, 0.92); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.50); cursor: pointer;
+  transition: transform var(--dur-base) var(--ease-spring), color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), background var(--dur-fast) var(--ease-out);
 }
-
-.image-viewer__close:hover {
-  transform: rotate(90deg) scale(1.06);
-  color: var(--accent);
-  border-color: var(--border-hover);
-  background: rgba(28, 32, 39, 0.96);
-}
-
-.image-viewer__close:active {
-  transform: rotate(90deg) scale(0.94);
-}
-
-.image-viewer__close svg {
-  width: 17px;
-  height: 17px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-}
-
-body.image-viewer-open {
-  overflow: hidden;
-}
+.image-viewer__close:hover { transform: rotate(90deg) scale(1.06); color: var(--accent); border-color: var(--border-hover); background: rgba(28, 32, 39, 0.96); }
+.image-viewer__close:active { transform: rotate(90deg) scale(0.94); }
+.image-viewer__close svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+body.image-viewer-open { overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
-  .image-viewer,
-  .image-viewer__panel,
-  .image-viewer__close,
-  .image-viewer-trigger,
-  .link-card.is-tilting,
-  .project-card.is-tilting {
-    transition: none !important;
-  }
+  .image-viewer, .image-viewer__panel, .image-viewer__close, .image-viewer-trigger, .link-card.is-tilting, .project-card.is-tilting { transition: none !important; }
 }
