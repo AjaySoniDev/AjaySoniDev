@@ -1,223 +1,210 @@
-<h1 align="center">Ajay Soni</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Applied AI/ML &amp; Computer Vision Systems Builder · SAS Certified Associate</strong><br>
-  GitHub profile repository and canonical personal portfolio gateway deployed at <a href="https://www.ajaysonidev.site/">ajaysonidev.site</a> — static HTML/CSS/JS with obsidian dark UI, structured SEO/JSON-LD, AI crawler guidance, and downloadable resume.
+# Ajay Soni
+
+### Applied AI · Data Science · Computer Vision · Practical ML Systems 
+
+<p>
+  BCA Data Science student building practical machine learning, computer vision, and data-driven systems.
+  <br />
+  Focused on turning experiments, notebooks, and models into usable tools, structured workflows, and real-world applications.
 </p>
 
-<p align="center">
-  <img alt="Focus" src="https://img.shields.io/badge/focus-Applied%20AI%2FML%20%26%20CV-blue">
-  <img alt="Certification" src="https://img.shields.io/badge/SAS-Certified%20Associate-success">
-  <img alt="Stack" src="https://img.shields.io/badge/site-Static%20HTML%20%2F%20CSS%20%2F%20JS-yellow">
-  <img alt="Theme" src="https://img.shields.io/badge/theme-Obsidian%20Dark%20%230b0c0e-181717">
-  <img alt="SEO" src="https://img.shields.io/badge/SEO-JSON--LD%20%2B%20llms.txt-purple">
-  <img alt="Deploy" src="https://img.shields.io/badge/deploy-Vercel-black">
+<br />
+
+<p>
+  <a href="https://github.com/AjaySoniDev?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-AI%20%7C%20ML%20%7C%20Data%20Science-2563EB?style=for-the-badge" alt="Projects" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Applied%20Machine%20Learning-16A34A?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Direction-Computer%20Vision%20%26%20Edge%20AI-F97316?style=for-the-badge" alt="Direction" />
 </p>
 
-<p align="center">
-  <a href="https://www.ajaysonidev.site/">Website</a> ·
-  <a href="https://www.ajaysonidev.site/projects">Projects</a> ·
-  <a href="https://www.linkedin.com/in/ajaysonidev/">LinkedIn</a> ·
-  <a href="https://github.com/AjaySoniDev">GitHub</a> ·
-  <a href="https://www.instagram.com/ajaysonidev/">Instagram</a> ·
-  <a href="mailto:officialprofessionalmail@gmail.com">Email</a>
+<br />
+
+<p>
+  <a href="https://www.linkedin.com/in/ajaysonidev/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ajay%20Soni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:programmingwithcode@gmail.com">
+    <img src="https://img.shields.io/badge/Email-programmingwithcode%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/AjaySoniDev">
+    <img src="https://img.shields.io/badge/GitHub-AjaySoni--Dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
-<p align="center">
-  <a href="#overview">Overview</a> ·
-  <a href="#what-this-repo-contains">Contents</a> ·
-  <a href="#implemented-pages">Pages</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="#deployment">Deployment</a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=AjaySoniDev&style=for-the-badge&color=2563EB" alt="Profile views" />
 </p>
 
----
-
-## Overview
-
-This repository serves two roles:
-
-1. **GitHub Profile Repository** for [`@AjaySoniDev`](https://github.com/AjaySoniDev).
-2. **Canonical Personal Website &amp; Links Gateway** hosted on Vercel at [`https://www.ajaysonidev.site/`](https://www.ajaysonidev.site/).
-
-It is a zero-build, zero-runtime-dependency static site focused on fast loading, clean obsidian dark aesthetics (`#0b0c0e`), strong search-engine and AI-crawler discoverability (`JSON-LD`, `sitemap.xml`, `robots.txt`, `llms.txt`), and accessible progressive enhancement.
-
-```text
-Visitor / Recruiter / Crawler
-  ↓
-Vercel Edge (www.ajaysonidev.site)
-  ├── Security & Cache Headers (vercel.json)
-  ├── Canonical profile gateway (index.html)
-  ├── Selected projects gallery (projects.html)
-  ├── Downloadable Resume (Resume.pdf)
-  └── Discovery metadata (llms.txt, robots.txt, sitemap.xml, site.webmanifest)
-```
+</div>
 
 ---
 
-## What This Repo Contains
+## Profile
 
-| Area | What is included |
-|---|---|
-| Profile gateway | `index.html` — centered avatar/status indicator, headline, one-click email copy, 7 link cards (`Projects`, `GitHub`, `LinkedIn`, `Download Resume`, `DevArise Platform`, `Email`, `Instagram`), accessible featured-image lightbox, social footer, and Schema.org `@graph` JSON-LD (`Person`, `WebSite`, `ProfilePage`). |
-| Projects page | `projects.html` — dedicated curated gallery showcasing 6 selected public repositories with scroll progress bar, staggered card reveals, and social footer. |
-| Stylesheets | `styles.css`, `portfolio-enhancements.css`, and `desktop-responsive.css` — obsidian dark theme, glass/spotlight card styling, ambient glows, and responsive desktop/mobile layouts. |
-| Progressive enhancement JS | `app.js` — dark-theme lock (`#0b0c0e`), clipboard copy with fallback and toast feedback, accessible lightbox dialog (Escape/backdrop close &amp; focus return), scroll-progress hairline, `IntersectionObserver` reveals, pointer ambient glow, subtle 3D card tilt (fine pointer only), and `prefers-reduced-motion` support. |
-| Resume &amp; brand assets | `Resume.pdf`, `profile-search-icon.png`, `favicon.png`, and `assets/` (profile photo, featured image, official Gmail/Instagram/DevArise/PDF/Projects SVGs, plus `ICON_SOURCES.md` attribution). |
-| SEO &amp; PWA metadata | `llms.txt`, `robots.txt` (explicitly allowing major search and AI crawlers), `sitemap.xml` (with image sitemap metadata), and `site.webmanifest` (installable web app metadata + GitHub/LinkedIn shortcuts). |
-| Edge configuration | `vercel.json` — `cleanUrls: true`, immutable caching for `/assets/*`, CSP, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `COOP`, and permanent `/favicon.ico` → `/profile-search-icon.png` redirect. |
+I work on applied AI and data science projects where the goal is not only model training, but also building systems that are understandable, usable, and documented.
+
+My current focus areas are machine learning workflows, computer vision pipelines, notebook-based experimentation, data science tools, and edge-focused AI ideas.
 
 ---
 
-## Implemented Pages
+## Featured Public Repositories
 
-| Route | File | Purpose |
-|---|---|---|
-| `/` | `index.html` | Canonical profile landing page, contact/social links, DevArise link, Resume download, and featured image viewer. |
-| `/projects` | `projects.html` | Selected public project showcase across applied AI/ML, computer vision, AI security, and learning libraries. |
-| `/Resume.pdf` | `Resume.pdf` | Direct downloadable PDF resume (`Ajay-Soni-Resume.pdf`). |
-
----
-
-## Featured Projects
-
-Listed on `projects.html`:
-
-| Project | Category | Summary |
-|---|---|---|
-| [`VXN-RAMNet`](https://github.com/AjaySoniDev/VXN-RAMNet) | Research prototype | GPS-free visual route-memory research prototype for constrained camera-only route learning and recognition. |
-| [`VeriTrustLab`](https://github.com/AjaySoniDev/VeriTrustLab-Security) | Active prototype | Email threat detection, infrastructure analysis, forensic intelligence, and provenance-aware evidence workflows. |
-| [`AI-DS-100`](https://github.com/AjaySoniDev/AI-DS-100) | Project lab | Structured notebook-based applied AI and Data Science project collection (78 committed ZIP bundles across Basic, Intermediate, and Advanced tracks). |
-| [`AdversarialPrompt-Scanner`](https://github.com/AjaySoniDev/AdversarialPrompt-Scanner) | AI security | Prompt-injection and adversarial-prompt scanning workflow for protecting downstream LLM interactions. |
-| [`Waste-Segmentation-CNN`](https://github.com/AjaySoniDev/Waste-Segmentation-CNN) | CV prototype | Smart waste classification and route-optimization educational prototype built around image classification. |
-| [`PerceptronX-Lib`](https://github.com/AjaySoniDev/PerceptronX-Lib) | Learning library | Custom Python perceptron learning library covering training, scaling, prediction, and evaluation fundamentals. |
-
----
-
-## Features
-
-| Area | Current Implementation |
-|---|---|
-| Technical focus | Applied AI/ML, computer vision, practical ML systems, agentic/tool-using AI systems, Python/R/C/JavaScript engineering, and SAS Visual Statistics. |
-| Structured identity | Schema.org JSON-LD `@graph` defining `Person`, `WebSite`, and `ProfilePage` with `hasCredential` for *SAS Certified Associate: Modeling Using SAS Visual Statistics*. |
-| AI-crawler readiness | `llms.txt` provides canonical identity and public-source guidance; `robots.txt` explicitly permits `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, and `Google-Extended`. |
-| Accessible interactions | Skip links, ARIA labels/roles, Escape-to-close lightbox with focus restoration, live-region toast notifications, and `<noscript>` reveal fallbacks. |
-| Motion &amp; pointer polish | Subtle 3D tilt, card spotlight, scroll progress bar, and ambient pointer glow gated to fine pointers and disabled when `prefers-reduced-motion: reduce`. |
-| Clipboard reliability | Uses `navigator.clipboard.writeText` in secure contexts with a hidden `<textarea>` + `execCommand('copy')` fallback. |
-| Asset caching &amp; CSP | `vercel.json` serves `/assets/*` with `max-age=31536000, immutable`, `/profile-search-icon.png` with 24-hour revalidation, and a hardened Content-Security-Policy. |
-
----
-
-## User Flow
-
-```text
-Open www.ajaysonidev.site
-  ↓
-View profile identity, availability indicator & headline
-  ↓
-Copy email OR open Featured Image Viewer
-  ↓
-Jump to /projects (6 curated repositories) OR Download Resume.pdf OR visit GitHub / LinkedIn / DevArise / Instagram
-```
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">VXN-RAMNet</h3>
+      <p align="center">
+        GPS-free visual route memory research system using video frames, EfficientNetB0 embeddings, similarity matching, and backtracking branch-graph logic.
+      </p>
+      <p align="center">
+        <a href="https://github.com/AjaySoniDev/VXN-RAMNet">
+          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="VXN-RAMNet Repository" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Type-Research%20Prototype-2563EB?style=flat-square" alt="Research Prototype" />
+        <img src="https://img.shields.io/badge/Focus-Computer%20Vision-16A34A?style=flat-square" alt="Computer Vision" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">AI-DS-100</h3>
+      <p align="center">
+        Structured AI and Data Science project lab with implemented notebook bundles across basic, intermediate, and advanced learning levels.
+      </p>
+      <p align="center">
+        <a href="https://github.com/AjaySoniDev/AI-DS-100">
+          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="AI-DS-100 Repository" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Type-Project%20Lab-2563EB?style=flat-square" alt="Project Lab" />
+        <img src="https://img.shields.io/badge/Focus-Data%20Science-16A34A?style=flat-square" alt="Data Science" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Architecture
+## Core Areas
 
-```mermaid
-flowchart TD
-  VISITOR["Visitor / Search Engine / AI Crawler"] --> VERCEL["Vercel Edge (www.ajaysonidev.site)"]
-  VERCEL --> HDR["CSP + Security + Cache Headers (vercel.json)"]
-  VERCEL --> HOME["index.html (Profile Gateway + JSON-LD)"]
-  VERCEL --> PROJ["projects.html (6 Featured Projects)"]
-  VERCEL --> META["llms.txt · robots.txt · sitemap.xml · site.webmanifest"]
-  VERCEL --> PDF["Resume.pdf"]
-
-  HOME --> CSS["styles.css + portfolio-enhancements.css + desktop-responsive.css"]
-  PROJ --> CSS
-  HOME --> JS["app.js (Lightbox, Copy, Tilt, Scroll Progress, Reveals)"]
-  PROJ --> JS
-  HOME --> ASSETS["assets/ (profile.jpg, image.jpg, official SVGs)"]
-```
-
----
-
-## Trust Boundaries & Claim Boundaries
-
-1. **Public-source grounding** — as documented in `llms.txt`, use `ajaysonidev.site`, GitHub, and LinkedIn as primary public evidence; do not infer unverified employers, metrics, or production maturity beyond committed sources.
-2. **Icon attribution** — third-party brand icon origins (Google Gmail, Meta Instagram, Adobe PDF guidelines, Google Material Design Icons) are tracked in [`assets/ICON_SOURCES.md`](assets/ICON_SOURCES.md).
-3. **Static site scope** — this repository contains no backend server, database, analytics tracker, or runtime secrets.
-4. **Link maintenance** — note that `projects.html` links VeriTrustLab to `AjaySoniDev/VeriTrustLab`; the live private repository name on GitHub is `AjaySoniDev/VeriTrustLab-Security`.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>Machine Learning</b>
+      <br />
+      Model training, evaluation, classification, regression, and workflow automation.
+    </td>
+    <td align="center" width="33%">
+      <b>Computer Vision</b>
+      <br />
+      Visual route memory, CNN pipelines, image classification, and edge-focused vision systems.
+    </td>
+    <td align="center" width="33%">
+      <b>Data Science Tools</b>
+      <br />
+      EDA tools, AutoML workflows, notebooks, dashboards, and structured project labs.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Structure
+## Technical Stack
 
-```text
-AjaySoniDev/
-├── assets/
-│   ├── devarise-logo.svg         # DevArise brand mark
-│   ├── devarise-wordmark.svg     # DevArise wordmark
-│   ├── gmail-official.svg        # Official Gmail product SVG
-│   ├── ICON_SOURCES.md           # Icon attribution & guidelines
-│   ├── image.jpg                 # Lightbox featured image (lazy-loaded)
-│   ├── instagram-official.svg    # Official Instagram gradient glyph
-│   ├── pdf-icon.svg              # PDF glyph
-│   ├── profile.jpg               # Canonical profile portrait (640x640)
-│   ├── projects-icon-black.svg   # Material dashboard glyph (dark)
-│   └── projects-icon.svg         # Material dashboard glyph
-├── .gitignore
-├── app.js                        # UI interactions & progressive enhancement
-├── desktop-responsive.css        # Desktop layout overrides
-├── favicon.png                   # Fallback favicon
-├── index.html                    # Main profile & links gateway
-├── llms.txt                      # AI-crawler identity & guidance
-├── portfolio-enhancements.css    # Visual polish, spotlight & animation styles
-├── profile-search-icon.png       # Primary 96x96 search/favicon icon
-├── projects.html                 # Curated projects page
-├── README.md                     # GitHub profile & repository documentation
-├── Resume.pdf                    # Downloadable resume
-├── robots.txt                    # Search & AI crawler directives
-├── site.webmanifest              # Web app manifest & shortcuts
-├── sitemap.xml                   # XML + image sitemap
-├── styles.css                    # Core design system & dark theme
-└── vercel.json                   # Headers, CSP, clean URLs & caching
-```
+<div align="center">
 
----
+### Languages
 
-## Local Run
+<p>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-No package install or build step required:
+### AI, Data Science and Notebooks
 
-```bash
-python3 -m http.server 8000
-```
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+</p>
 
-Open `http://localhost:8000/` (and `http://localhost:8000/projects.html`) in your browser.
+### Web, Tools and Deployment
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Shiny-0099F9?style=for-the-badge&logo=rstudio&logoColor=white" alt="Shiny" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+</div>
 
 ---
 
-## Deployment
+## Current Learning Direction
 
-Deploy `main` to Vercel with the custom domain `www.ajaysonidev.site`:
+<div align="center">
 
-1. Keep `cleanUrls: true` and `trailingSlash: false` enabled via `vercel.json`.
-2. Bump cache-busting query strings (`?v=...`) when updating `styles.css`, `app.js`, or images under `/assets/` (which are served with `immutable` 1-year caching).
-3. Verify `https://www.ajaysonidev.site/sitemap.xml`, `robots.txt`, and `llms.txt` resolve with HTTP `200`.
+<table>
+  <tr>
+    <td align="center">Mathematics for AI/ML</td>
+    <td align="center">Python and model implementation</td>
+    <td align="center">Computer vision systems</td>
+    <td align="center">Real-world deployment workflows</td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
-## Validation & Maturity
+## GitHub Stats
 
-This is a **production static personal profile site and GitHub profile README repository**. It has no backend APIs, ML inference code, or automated test suite.
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://git.io/awesome-stats-card">
+        <img
+          src="https://awesome-github-stats.azurewebsites.net/user-stats/AjaySoniDev?cardType=level&theme=dark&fontFamily=&preferLogin=false&Border=18040400"
+          alt="Ajay Soni GitHub Stats"
+        />
+      </a>
+    </td>
+    <!-- <td align="center">
+      <a href="https://git.io/awesome-stats-card">
+        <img
+          src="https://github-readme-streak-stats.herokuapp.com?user=AjaySoniDev&theme=dark&hide_border=true"
+          alt="Ajay Soni GitHub Stats"
+        />
+      </a>
+    </td> -->
+  </tr>
+
+  
+</table>
+
+</div>
 
 ---
 
-## Important Notes
+<div align="center">
 
-- Canonical contact email: `officialprofessionalmail@gmail.com`.
-- Canonical profiles: [Website](https://www.ajaysonidev.site/) · [GitHub](https://github.com/AjaySoniDev) · [LinkedIn](https://www.linkedin.com/in/ajaysonidev/) · [Instagram](https://www.instagram.com/ajaysonidev/).
-- Because `/assets/*` uses `Cache-Control: public, max-age=31536000, immutable`, always update `?v=` query parameters when replacing assets.
+<b>Learning by building. Improving by shipping. Documenting the process.</b>
+
+</div>
