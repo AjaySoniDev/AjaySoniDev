@@ -59,7 +59,7 @@ Vercel Edge (www.ajaysonidev.site)
 | Area | What is included |
 |---|---|
 | Profile gateway | `index.html` — centered avatar/status indicator, headline, one-click email copy, 7 link cards (`Projects`, `GitHub`, `LinkedIn`, `Download Resume`, `DevArise Platform`, `Email`, `Instagram`), accessible featured-image lightbox, social footer, and Schema.org `@graph` JSON-LD (`Person`, `WebSite`, `ProfilePage`). |
-| Projects page | `projects.html` — dedicated curated gallery showcasing 10 selected repositories with scroll progress bar, staggered card reveals, and social footer. |
+| Projects page | `projects.html` — dedicated curated gallery showcasing 10 selected repositories ordered from flagship to foundational, with scroll progress bar, staggered card reveals, and social footer. |
 | Stylesheets | `styles.css`, `portfolio-enhancements.css`, and `desktop-responsive.css` — obsidian dark theme, glass/spotlight card styling, ambient glows, and responsive desktop/mobile layouts. |
 | Progressive enhancement JS | `app.js` — dark-theme lock (`#0b0c0e`), clipboard copy with fallback and toast feedback, accessible lightbox dialog (Escape/backdrop close &amp; focus return), scroll-progress hairline, `IntersectionObserver` reveals, pointer ambient glow, subtle 3D card tilt (fine pointer only), and `prefers-reduced-motion` support. |
 | Resume &amp; brand assets | `Resume.pdf`, `profile-search-icon.png`, `favicon.png`, and `assets/` (profile photo, featured image, official Gmail/Instagram/DevArise/PDF/Projects SVGs, plus `ICON_SOURCES.md` attribution). |
@@ -73,27 +73,27 @@ Vercel Edge (www.ajaysonidev.site)
 | Route | File | Purpose |
 |---|---|---|
 | `/` | `index.html` | Canonical profile landing page, contact/social links, DevArise link, Resume download, and featured image viewer. |
-| `/projects` | `projects.html` | Selected project showcase across applied AI/ML, computer vision, AI security, tools, and learning libraries. |
+| `/projects` | `projects.html` | Selected project showcase ordered from flagship to foundational. |
 | `/Resume.pdf` | `Resume.pdf` | Direct downloadable PDF resume (`Ajay-Soni-Resume.pdf`). |
 
 ---
 
 ## Featured Projects
 
-Listed on `projects.html`:
+Listed on `projects.html` (ordered from top priority to foundational):
 
-| Project | Category | Summary |
-|---|---|---|
-| [`VXN-RAMNet`](https://github.com/AjaySoniDev/VXN-RAMNet) | Research prototype | GPS-free visual route-memory research prototype for constrained camera-only route learning and recognition. |
-| [`VeriTrustLab-Security`](https://github.com/AjaySoniDev/VeriTrustLab-Security) | Active prototype | Email threat detection, infrastructure analysis, forensic intelligence, and provenance-aware evidence workflows. |
-| [`VisionX`](https://github.com/AjaySoniDev/VisionX) | Evidence site | Judge-facing SIH 2026 evidence site for the assistive wearable vision concept backed by VXN-RAMNet research artifacts. |
-| [`AI-DS-100`](https://github.com/AjaySoniDev/AI-DS-100) | Project lab | Structured notebook-based applied AI and Data Science project collection with 78 bundles across three difficulty tracks. |
-| [`AdversarialPrompt-Scanner`](https://github.com/AjaySoniDev/AdversarialPrompt-Scanner) | AI security | Prompt-injection and adversarial-prompt scanning workflow for protecting downstream LLM interactions. |
-| [`PerceptronX-Lib`](https://github.com/AjaySoniDev/PerceptronX-Lib) | Learning library | Custom Python perceptron learning library covering gradient descent, scaling, prediction, and evaluation fundamentals. |
-| [`AutoML-Tool`](https://github.com/AjaySoniDev/AutoML-Tool) | ML tool | Guided Python Shiny prototype for tabular ML preprocessing, encoding, polynomial features, model comparison, and prediction. |
-| [`AutoEDA-Tool`](https://github.com/AjaySoniDev/AutoEDA-Tool) | EDA tool | Interactive R Shiny app for CSV upload, summary statistics, IQR outlier detection, density plots, and Pearson correlation. |
-| [`Weather-Sense-ML`](https://github.com/AjaySoniDev/Weather-Sense-ML) | Desktop ML | Cross-language C Win32 GUI and Python Random Forest weather classifier with subprocess inference and in-memory history. |
-| [`Num-Guess-C`](https://github.com/AjaySoniDev/Num-Guess-C) | First project | Native Unicode Win32 number-guessing game in C with validation, hints, attempt-based scoring, and restart state. |
+| # | Project | Category | Summary |
+|---:|---|---|---|
+| 1 | [`VeriTrustLab-Security`](https://github.com/AjaySoniDev/VeriTrustLab-Security) | Flagship security | Email threat detection, infrastructure analysis, forensic intelligence, and provenance-aware evidence workflows. |
+| 2 | [`VXN-RAMNet`](https://github.com/AjaySoniDev/VXN-RAMNet) | Research prototype | GPS-free visual route-memory research prototype for constrained camera-only route learning and recognition. |
+| 3 | [`VisionX`](https://github.com/AjaySoniDev/VisionX) | Evidence site | Judge-facing SIH 2026 evidence site for the assistive wearable vision concept backed by VXN-RAMNet research artifacts. |
+| 4 | [`AI-DS-100`](https://github.com/AjaySoniDev/AI-DS-100) | Project lab | Structured notebook-based applied AI and Data Science project collection with 78 bundles across three difficulty tracks. |
+| 5 | [`AdversarialPrompt-Scanner`](https://github.com/AjaySoniDev/AdversarialPrompt-Scanner) | AI security | Prompt-injection and adversarial-prompt scanning workflow for protecting downstream LLM interactions. |
+| 6 | [`PerceptronX-Lib`](https://github.com/AjaySoniDev/PerceptronX-Lib) | Learning library | Custom Python perceptron learning library covering gradient descent, scaling, prediction, and evaluation fundamentals. |
+| 7 | [`AutoML-Tool`](https://github.com/AjaySoniDev/AutoML-Tool) | ML tool | Guided Python Shiny prototype for tabular ML preprocessing, encoding, polynomial features, model comparison, and prediction. |
+| 8 | [`AutoEDA-Tool`](https://github.com/AjaySoniDev/AutoEDA-Tool) | EDA tool | Interactive R Shiny app for CSV upload, summary statistics, IQR outlier detection, density plots, and Pearson correlation. |
+| 9 | [`Weather-Sense-ML`](https://github.com/AjaySoniDev/Weather-Sense-ML) | Desktop ML | Cross-language C Win32 GUI and Python Random Forest weather classifier with subprocess inference and in-memory history. |
+| 10 | [`Num-Guess-C`](https://github.com/AjaySoniDev/Num-Guess-C) | First project | Native Unicode Win32 number-guessing game in C with validation, hints, attempt-based scoring, and restart state. |
 
 ---
 
@@ -120,7 +120,7 @@ View profile identity, availability indicator & headline
   ↓
 Copy email OR open Featured Image Viewer
   ↓
-Jump to /projects (10 curated repositories) OR Download Resume.pdf OR visit GitHub / LinkedIn / DevArise / Instagram
+Jump to /projects (10 prioritized repositories) OR Download Resume.pdf OR visit GitHub / LinkedIn / DevArise / Instagram
 ```
 
 ---
@@ -132,7 +132,7 @@ flowchart TD
   VISITOR["Visitor / Search Engine / AI Crawler"] --> VERCEL["Vercel Edge (www.ajaysonidev.site)"]
   VERCEL --> HDR["CSP + Security + Cache Headers (vercel.json)"]
   VERCEL --> HOME["index.html (Profile Gateway + JSON-LD)"]
-  VERCEL --> PROJ["projects.html (10 Featured Projects)"]
+  VERCEL --> PROJ["projects.html (10 Prioritized Projects)"]
   VERCEL --> META["llms.txt · robots.txt · sitemap.xml · site.webmanifest"]
   VERCEL --> PDF["Resume.pdf"]
 
@@ -176,7 +176,7 @@ AjaySoniDev/
 ├── llms.txt                      # AI-crawler identity & guidance
 ├── portfolio-enhancements.css    # Visual polish, spotlight & animation styles
 ├── profile-search-icon.png       # Primary 96x96 search/favicon icon
-├── projects.html                 # Curated projects page
+├── projects.html                 # Prioritized projects page
 ├── README.md                     # GitHub profile README
 ├── README.portfolio.md           # Portfolio website documentation (this file)
 ├── Resume.pdf                    # Downloadable resume
